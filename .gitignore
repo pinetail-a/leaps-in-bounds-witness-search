@@ -1,0 +1,17 @@
+# Binaries & build artifacts
+*.out
+*.o
+*.exe
+*.so
+
+# Generated witness / intermediate text outputs
+*.txt
+*.txt.xz
+*.g6
+*.s6
+*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
