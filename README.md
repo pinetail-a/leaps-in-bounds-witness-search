@@ -17,6 +17,7 @@
 | **Zarankiewicz** | `zarankiewicz-18-4` | $\ge 193$ | **$\ge 195$** | $+2$ | $6 \times 6$ ブロックの $3 \times 3$ 巡回行列（$\mathbb{Z}_3$ 不変）＋最急降下タブー探索 | [#397](https://github.com/daniel-munro/leaps-in-bounds/pull/397) |
 | **Zarankiewicz** | `zarankiewicz-17-4` | $\ge 176$ | **$\ge 177$** | $+1$ | $4 \times 4$ ブロックの $4 \times 4$ 巡回行列＋固定縁1行1列（$\mathbb{Z}_4$ 不変）＋SA | [#397](https://github.com/daniel-munro/leaps-in-bounds/pull/397) |
 | **Zarankiewicz** | `zarankiewicz-33-2` | $\le 203$ | **$\le 202$** | $-1$ | 次数6周りの `slackCost` 会計＋重い行2本以上の低次数列共有による $K_{2,2}$ 強制（Lean 4） | [#454](https://github.com/daniel-munro/leaps-in-bounds/pull/454) |
+| **Rectilinear Crossing** | `rectilinear-crossing`（17件: $n=61..100$） | 各現行上界 | **計 -89 交点**（最大 $n=99$: -38） | $-89$ | 1D Arrangement Ray Sweep（80-bit `long double` フィラメント指向・周期SA・2点 Ejection Chain・近接ペア同時回転・凸包外射影リマッピング） | [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465) |
 
 ※ 上記に加え、`ternary-covering-code/` には5種類の手法の実装と実験知見を収録しています。また、既存文献上界の Lean 4 形式化 PR（[#412](https://github.com/daniel-munro/leaps-in-bounds/pull/412) Snake/Coil、[#414](https://github.com/daniel-munro/leaps-in-bounds/pull/414) Kissing Number、[#418](https://github.com/daniel-munro/leaps-in-bounds/pull/418) Tammes、[#445](https://github.com/daniel-munro/leaps-in-bounds/pull/445) Rectilinear Crossing）も並行して提出しています。
 
@@ -28,6 +29,7 @@
 - [`van-der-waerden/`](van-der-waerden/README.md) — 局所再彩色・両端拡張エンジン、Zipped Rabung 探索、幅5パレット積（5ファイル）
 - [`zarankiewicz/`](zarankiewicz/README.md) — $\mathbb{Z}_m$ 不変ブロック巡回・縁付き巡回・Toeplitz・bit-parallel SA/タブー・CP-SAT LNS（13ファイル）
 - [`zarankiewicz-upper/`](zarankiewicz-upper/README.md) — DGH LP / MILP / 非対称DP / `slackCost` 解析・`z(33; 2) <= 202` 発見記録（11ファイル）
+- [`rectilinear-crossing/`](rectilinear-crossing/README.md) — 1D Arrangement Ray Sweep・周期 SA・2点 Ejection Chain・近接ペア同時回転・射影リマッピング・$C_3$ 対称探索（6ファイル＋記録）
 
 ## 実行環境・ビルド方法
 
