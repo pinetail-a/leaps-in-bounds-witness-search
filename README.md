@@ -18,6 +18,7 @@
 | **Zarankiewicz** | `zarankiewicz-17-4` | $\ge 176$ | **$\ge 177$** | $+1$ | $4 \times 4$ ブロックの $4 \times 4$ 巡回行列＋固定縁1行1列（$\mathbb{Z}_4$ 不変）＋SA | [#397](https://github.com/daniel-munro/leaps-in-bounds/pull/397) |
 | **Zarankiewicz** | `zarankiewicz-33-2` | $\le 203$ | **$\le 202$** | $-1$ | 次数6周りの `slackCost` 会計＋重い行2本以上の低次数列共有による $K_{2,2}$ 強制（Lean 4） | [#454](https://github.com/daniel-munro/leaps-in-bounds/pull/454) |
 | **Rectilinear Crossing** | `rectilinear-crossing`（17件: $n=61..100$） | 各現行上界 | **計 -89 交点**（最大 $n=99$: -38） | $-89$ | 1D Arrangement Ray Sweep（80-bit `long double` フィラメント指向・周期SA・2点 Ejection Chain・近接ペア同時回転・凸包外射影リマッピング） | [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465) |
+| **Rectilinear Crossing** | `rectilinear-crossing`（35件: $n=42..100$） | 各現行上界（#495後） | **計 -456 交点**（最大 $n=99$: -88） | $-456$ | 256-bit 有理数 1D ラインスウィープ・2D 直交バウンス・2-opt Ejection・Delete-$k$・テレポート掃引・サブ整数自動ズーム・Cross-$n$ カスケード | [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506) |
 
 ※ 上記に加え、`ternary-covering-code/` および `matmul-rank/` には各探索手法の実装と実験知見を収録しています。また、既存文献上界の Lean 4 形式化 PR（[#412](https://github.com/daniel-munro/leaps-in-bounds/pull/412) Snake/Coil、[#414](https://github.com/daniel-munro/leaps-in-bounds/pull/414) Kissing Number、[#418](https://github.com/daniel-munro/leaps-in-bounds/pull/418) Tammes、[#445](https://github.com/daniel-munro/leaps-in-bounds/pull/445) Rectilinear Crossing）も並行して提出しています。
 
@@ -29,7 +30,7 @@
 - [`van-der-waerden/`](van-der-waerden/README.md) — 局所再彩色・両端拡張エンジン、Zipped Rabung 探索、幅5パレット積（5ファイル）
 - [`zarankiewicz/`](zarankiewicz/README.md) — $\mathbb{Z}_m$ 不変ブロック巡回・縁付き巡回・Toeplitz・bit-parallel SA/タブー・CP-SAT LNS（13ファイル）
 - [`zarankiewicz-upper/`](zarankiewicz-upper/README.md) — DGH LP / MILP / 非対称DP / `slackCost` 解析・`z(33; 2) <= 202` 発見記録（11ファイル）
-- [`rectilinear-crossing/`](rectilinear-crossing/README.md) — 1D Arrangement Ray Sweep・周期 SA・2点 Ejection Chain・近接ペア同時回転・射影リマッピング・$C_3$ 対称探索（6ファイル＋記録）
+- [`rectilinear-crossing/`](rectilinear-crossing/README.md) — 1D Arrangement Ray Sweep・周期 SA・2-opt Ejection Chain・テレポート掃引・自動ズーム・Cross-$n$ カスケード・$C_3$ 対称探索（12ファイル＋記録）
 - [`matmul-rank/`](matmul-rank/README.md) — 行列積テンソルランク `⟨4,6,6⟩` / `⟨4,5,5⟩` に対する Z/F2/F3/SA Flip Graph・Hensel Lifting・行列フリー PCG-LM（R/C/平滑トリプル剪定）ソルバー群（24ファイル＋記録）
 
 ## 実行環境・ビルド方法

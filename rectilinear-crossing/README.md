@@ -1,7 +1,7 @@
 # Rectilinear Crossing Number (`rectilinear-crossing`)
 
 完全グラフ $K_n$ の直線交点数 $\overline{\mathrm{cr}}(K_n)$（$n \le 100$）の上界探索ソルバー群と実験記録です。
-このソルバー群により **17 件の世界記録上界（総改善 -89 交点）** を更新し、[`daniel-munro/leaps-in-bounds#465`](https://github.com/daniel-munro/leaps-in-bounds/pull/465) として提出しました。
+このソルバー群により **PR [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465)（17 件・総改善 -89 交点）** および **PR [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506)（35 件・総改善 -456 交点）** を達成・提出しました。
 
 ## 収録ファイル
 
@@ -13,12 +13,23 @@
 | `rcn_hybrid.cpp` | **ハイブリッド統合ソルバー** | `long double`（80-bit）フィラメント指向 Ray-Sweep SA（近傍点接線 40%・法線 20%・既存辺平行 15%）、近接ペア同時回転・スケーリング（純 2 点移動）、凸包外射影リマッピング、2〜3 点クラスタ Ruin-and-Recreate を統合。 |
 | `c3_sym_search.cpp` | **Eisenstein 格子 $C_3$ 対称探索** | 丸め誤差ゼロの整数 $120^\circ$ 回転 $R(a,b)=(-b,a-b)$ による 3 翼対称化＋軌道同時局所探索（$n=63..100$ の $3k, 3k+1$ を検証。$n=63, 75$ は `+558` まで接近する一方、大 $n$ では非対称構造が有利であることを確認）。 |
 | `scan_del.cpp` | **Cross-$n$ 最適 1 点削除スキャナ** | $(n+1)$ 点最良配置から全 $n+1$ 通りの 1 点削除交点数を $O(n^3)$ で厳密計算し、次 $n$ へのシード候補を探索。 |
+| `rcn_teleport_sweep.cpp` | **Teleport Sweep + 2-Opt Ejection + Auto-Zoom** | `__int128` 方向判定・256-bit 有理数順序付け・32-bit LSB Radix Sort による高速 1D ラインスウィープに、2D 直交バウンス、2-opt Ejection Chain、Delete-$k$ クラスタ破壊再構築、大域テレポート掃引、サブ整数極薄セルの自動ズーム、保存前 $O(n^4)$ ブルートフォース検算を統合（PR #506）。 |
+| `rcn_xseed.cpp` | **Cross-$n$ & 射影変換シード生成器** | `del1`（$n+1 \to n$）、`ins1`（$n-1 \to n$ ラインスウィープ最適挿入）、`proj`（射影カット検査＋凸包外射影拡大リマップ）を生成（PR #506）。 |
+| `rcn_wave_driver.py` | **10 並列ウェーブ＋カスケード探索ドライバ** | `xseed`, `wave1a/1b/1c`, `cascade`, `wave2a/2b`, `wave3` を実行し、全候補を Python 任意精度整数 `exact_verify_fast` で検算して最良解を更新。 |
+| `harvest_upstream.py` | **上流最新証明書ハーベスタ** | `daniel-munro/leaps-in-bounds` `upstream/main` から最新の上界証明書を取得・厳密検算してベースラインを構築。 |
+| `export_v2_certs.py` | **証明書エクスポート＆独立検算** | 最良点集合を独立した Python $O(n^4)$ `rectilinear_crossings` / `no_three_collinear` で検算し、YAML 証明書を出力。 |
+| `run_official_checks_v2.py` | **公式チェッカー一括実行** | `check_notes`、`verify_certificates.py --dry-run`、`check_certificates.py --allow-pending --new` を一括実行。 |
 
 ## ビルド・実行例
 
 ```bash
 g++ -O3 -march=native -fopenmp rcn_hybrid.cpp -o rcn_hybrid
 ./rcn_hybrid <input.yml_or_pts> <output.pts> <seconds>
+
+# PR #506 次世代ソルバー（C++20）
+g++ -O3 -march=native -std=c++20 rcn_teleport_sweep.cpp -o rcn_teleport_sweep
+g++ -O3 -march=native -std=c++20 rcn_xseed.cpp -o rcn_xseed
+./rcn_teleport_sweep <input.txt> <output.txt> <seconds> <seed> <mode>
 ```
 
 ## 更新した 17 件の上界（PR #465）
@@ -44,3 +55,46 @@ g++ -O3 -march=native -fopenmp rcn_hybrid.cpp -o rcn_hybrid
 | 97 | 1,292,244 | **1,292,238** | -6 |
 | 99 | 1,404,522 | **1,404,484** | **-38** |
 | 100 | 1,463,326 | **1,463,320** | -6 |
+
+## 更新した 35 件の上界（PR #506）
+
+PR #465 / #476 / #495 反映後の `upstream/main`（`08b56cc`）から、さらに **35 件（合計 -456 交点）** を更新（うち 8 件 `n = 42, 44, 50, 51, 58, 59, 62, 71` は文献記録を突破）。
+すべて `scripts/verify_certificates.py --dry-run`（`35 of 35 certificates passed`）および `scripts/check_certificates.py --allow-pending --new` で検証済み。
+
+| $n$ | 旧上界 | 新上界 | 改善幅 |
+| :---: | :---: | :---: | :---: |
+| 42 | 40,590 | **40,587** | -3 |
+| 44 | 49,363 | **49,360** | -3 |
+| 50 | 84,218 | **84,216** | -2 |
+| 51 | 91,444 | **91,442** | -2 |
+| 58 | 156,035 | **156,034** | -1 |
+| 59 | 167,484 | **167,482** | -2 |
+| 62 | 205,624 | **205,622** | -2 |
+| 65 | 249,948 | **249,946** | -2 |
+| 66 | 266,132 | **266,130** | -2 |
+| 68 | 301,044 | **301,043** | -1 |
+| 69 | 319,679 | **319,677** | -2 |
+| 70 | 339,237 | **339,232** | -5 |
+| 71 | 359,639 | **359,637** | -2 |
+| 72 | 380,900 | **380,895** | -5 |
+| 74 | 426,381 | **426,373** | -8 |
+| 78 | 529,258 | **529,245** | -13 |
+| 80 | 587,261 | **587,256** | -5 |
+| 81 | 617,910 | **617,908** | -2 |
+| 82 | 649,855 | **649,851** | -4 |
+| 84 | 717,250 | **717,235** | -15 |
+| 85 | 752,965 | **752,955** | -10 |
+| 86 | 789,896 | **789,877** | -19 |
+| 87 | 828,111 | **828,109** | -2 |
+| 88 | 867,837 | **867,818** | -19 |
+| 89 | 908,922 | **908,920** | -2 |
+| 90 | 951,363 | **951,353** | -10 |
+| 91 | 995,402 | **995,400** | -2 |
+| 92 | 1,040,921 | **1,040,892** | -29 |
+| 94 | 1,136,563 | **1,136,546** | -17 |
+| 95 | 1,186,811 | **1,186,769** | -42 |
+| 96 | 1,238,548 | **1,238,524** | -24 |
+| 97 | 1,292,238 | **1,292,200** | -38 |
+| 98 | 1,347,493 | **1,347,462** | -31 |
+| 99 | 1,404,484 | **1,404,396** | **-88** |
+| 100 | 1,463,320 | **1,463,278** | -42 |
