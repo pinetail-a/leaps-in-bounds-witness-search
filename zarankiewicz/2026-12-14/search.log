@@ -1,0 +1,61 @@
+=== bc 6 3 5 234 2026-12-14T01:09:00+00:00
+BC-Tabu+SA z(18; 5) > 234 | 6x6*3 (vars=108, sum=79 -> w=237, time=120.0s)
+  Done z(18;5) 6x6*3: best_w=234 (orig=234), min_E_at_target=33
+=== bc 9 2 5 234 2026-12-14T01:11:00+00:00
+BC-Tabu+SA z(18; 5) > 234 | 9x9*2 (vars=162, sum=118 -> w=236, time=120.0s)
+  Done z(18;5) 9x9*2: best_w=234 (orig=234), min_E_at_target=67
+=== bc 3 6 5 234 2026-12-14T01:13:00+00:00
+BC-Tabu+SA z(18; 5) > 234 | 3x3*6 (vars=54, sum=40 -> w=240, time=120.0s)
+  Done z(18;5) 3x3*6: best_w=234 (orig=234), min_E_at_target=126
+=== bc 2 9 5 234 2026-12-14T01:15:00+00:00
+BC-Tabu+SA z(18; 5) > 234 | 2x2*9 (vars=36, sum=27 -> w=243, time=120.0s)
+  Done z(18;5) 2x2*9: best_w=234 (orig=234), min_E_at_target=226
+=== zm 4 4 1 5 209 2026-12-14T01:17:00+00:00
+Z_4-invariant z(17; 5) > 209 | 4x4*4 + 1 border (vars=73, time=120.0s)
+  Done Z_4 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 8 2 1 5 209 2026-12-14T01:19:00+00:00
+Z_2-invariant z(17; 5) > 209 | 8x8*2 + 1 border (vars=145, time=120.0s)
+  Done Z_2 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 2 8 1 5 209 2026-12-14T01:21:00+00:00
+Z_8-invariant z(17; 5) > 209 | 2x2*8 + 1 border (vars=37, time=120.0s)
+  Done Z_8 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 3 5 2 5 209 2026-12-14T01:23:00+00:00
+Z_5-invariant z(17; 5) > 209 | 3x3*5 + 2 border (vars=61, time=120.0s)
+  Done Z_5 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 5 3 2 5 209 2026-12-14T01:25:00+00:00
+Z_3-invariant z(17; 5) > 209 | 5x5*3 + 2 border (vars=99, time=120.0s)
+  Done Z_3 z(17;5): best=209 (orig=209, gain=+0)
+=== bc 6 3 5 234 2026-12-14T01:27:00+00:00
+BC-Tabu+SA z(18; 5) > 234 | 6x6*3 (vars=108, sum=79 -> w=237, time=120.0s)
+  Done z(18;5) 6x6*3: best_w=234 (orig=234), min_E_at_target=33
+=== bc 9 2 5 234 2026-12-14T01:29:01+00:00
+BC-Tabu+SA z(18; 5) > 234 | 9x9*2 (vars=162, sum=118 -> w=236, time=120.0s)
+  Done z(18;5) 9x9*2: best_w=234 (orig=234), min_E_at_target=67
+=== bc 3 6 5 234 2026-12-14T01:31:01+00:00
+BC-Tabu+SA z(18; 5) > 234 | 3x3*6 (vars=54, sum=40 -> w=240, time=120.0s)
+  Done z(18;5) 3x3*6: best_w=234 (orig=234), min_E_at_target=126
+=== bc 2 9 5 234 2026-12-14T01:33:01+00:00
+BC-Tabu+SA z(18; 5) > 234 | 2x2*9 (vars=36, sum=27 -> w=243, time=120.0s)
+  Done z(18;5) 2x2*9: best_w=234 (orig=234), min_E_at_target=226
+=== zm 4 4 1 5 209 2026-12-14T01:35:01+00:00
+Z_4-invariant z(17; 5) > 209 | 4x4*4 + 1 border (vars=73, time=120.0s)
+  Done Z_4 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 8 2 1 5 209 2026-12-14T01:37:01+00:00
+Z_2-invariant z(17; 5) > 209 | 8x8*2 + 1 border (vars=145, time=120.0s)
+  Done Z_2 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 2 8 1 5 209 2026-12-14T01:39:01+00:00
+Z_8-invariant z(17; 5) > 209 | 2x2*8 + 1 border (vars=37, time=120.0s)
+  Done Z_8 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 3 5 2 5 209 2026-12-14T01:41:01+00:00
+Z_5-invariant z(17; 5) > 209 | 3x3*5 + 2 border (vars=61, time=120.0s)
+  Done Z_5 z(17;5): best=209 (orig=209, gain=+0)
+=== zm 5 3 2 5 209 2026-12-14T01:43:01+00:00
+Z_3-invariant z(17; 5) > 209 | 5x5*3 + 2 border (vars=99, time=120.0s)
+  Done Z_3 z(17;5): best=209 (orig=209, gain=+0)
+=== bc 6 3 5 234 2026-12-14T01:45:01+00:00
+BC-Tabu+SA z(18; 5) > 234 | 6x6*3 (vars=108, sum=79 -> w=237, time=120.0s)
+  Done z(18;5) 6x6*3: best_w=234 (orig=234), min_E_at_target=33
+=== bc 9 2 5 234 2026-12-14T01:47:01+00:00
+BC-Tabu+SA z(18; 5) > 234 | 9x9*2 (vars=162, sum=118 -> w=236, time=120.0s)
+  Done z(18;5) 9x9*2: best_w=234 (orig=234), min_E_at_target=67
+DRIVER DONE 2026-12-14T01:49:01+00:00

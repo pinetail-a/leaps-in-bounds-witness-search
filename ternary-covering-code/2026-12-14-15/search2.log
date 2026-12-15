@@ -1,0 +1,45 @@
+=== cycle 1 guided 7 2 33 2026-12-14T03:55:39+00:00
+Guided SA: n=7 R=2 K=33 N=2187 |ball|=99 |shell_R|=60 sec=180.0 restarts=4 init=0
+[T0] done: best_uncov=4 total_iters=77578240 (431.0k it/s) time=180.00s
+[T1] done: best_uncov=4 total_iters=79470592 (441.5k it/s) time=180.00s
+=== cycle 1 guided 6 1 72 2026-12-14T03:58:39+00:00
+Guided SA: n=6 R=1 K=72 N=729 |ball|=13 |shell_R|=10 sec=180.0 restarts=4 init=0
+[T1] done: best_uncov=2 total_iters=83689472 (464.9k it/s) time=180.00s
+[T0] done: best_uncov=2 total_iters=83568640 (464.3k it/s) time=180.00s
+=== cycle 1 matrix 6 4 8 2026-12-14T04:01:39+00:00
+best 1 iters 6068614
+n=6 r=4 M=8 seed=201 iters=47600000 best_uncovered_syndromes=1
+=== cycle 2 guided 7 2 33 2026-12-14T04:02:39+00:00
+Guided SA: n=7 R=2 K=33 N=2187 |ball|=99 |shell_R|=60 sec=180.0 restarts=4 init=0
+[T1] done: best_uncov=12 total_iters=73435136 (407.9k it/s) time=180.02s
+[T0] done: best_uncov=16 total_iters=74336256 (412.9k it/s) time=180.02s
+=== cycle 2 guided 6 1 72 2026-12-14T04:05:39+00:00
+Guided SA: n=6 R=1 K=72 N=729 |ball|=13 |shell_R|=10 sec=180.0 restarts=4 init=0
+[T0] done: best_uncov=2 total_iters=84316160 (468.4k it/s) time=180.00s
+[T1] done: best_uncov=2 total_iters=84350976 (468.6k it/s) time=180.00s
+=== cycle 2 matrix 6 4 8 2026-12-14T04:08:39+00:00
+best 1 iters 3828816
+n=6 r=4 M=8 seed=202 iters=47800000 best_uncovered_syndromes=1
+=== cycle 3 guided 7 2 33 2026-12-14T04:09:39+00:00
+Guided SA: n=7 R=2 K=33 N=2187 |ball|=99 |shell_R|=60 sec=180.0 restarts=4 init=0
+[T0] done: best_uncov=3 total_iters=87934976 (488.5k it/s) time=180.00s
+[T1] done: best_uncov=16 total_iters=73007104 (405.6k it/s) time=180.00s
+=== cycle 3 guided 6 1 72 2026-12-14T04:12:39+00:00
+Guided SA: n=6 R=1 K=72 N=729 |ball|=13 |shell_R|=10 sec=180.0 restarts=4 init=0
+[T0] done: best_uncov=2 total_iters=85311488 (474.0k it/s) time=180.00s
+[T1] done: best_uncov=2 total_iters=84361216 (468.7k it/s) time=180.00s
+=== cycle 3 matrix 6 4 8 2026-12-14T04:15:39+00:00
+best 1 iters 1446309
+n=6 r=4 M=8 seed=203 iters=48000000 best_uncovered_syndromes=1
+=== cycle 4 guided 7 2 33 2026-12-14T04:16:39+00:00
+Guided SA: n=7 R=2 K=33 N=2187 |ball|=99 |shell_R|=60 sec=180.0 restarts=4 init=0
+[T1] done: best_uncov=4 total_iters=72357888 (402.0k it/s) time=180.00s
+[T0] done: best_uncov=3 total_iters=85170176 (473.2k it/s) time=180.00s
+=== cycle 4 guided 6 1 72 2026-12-14T04:19:39+00:00
+Guided SA: n=6 R=1 K=72 N=729 |ball|=13 |shell_R|=10 sec=180.0 restarts=4 init=0
+[T0] done: best_uncov=2 total_iters=84340736 (468.6k it/s) time=180.00s
+[T1] done: best_uncov=2 total_iters=83224576 (462.4k it/s) time=180.00s
+=== cycle 4 matrix 6 4 8 2026-12-14T04:22:39+00:00
+best 1 iters 5445999
+n=6 r=4 M=8 seed=204 iters=47800000 best_uncovered_syndromes=1
+DONE2

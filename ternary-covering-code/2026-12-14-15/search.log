@@ -1,0 +1,289 @@
+=== cycle 1 cfg 7 3 11 seed 101 2026-12-14T03:14:58+00:00
+best 50 iters 30322
+best 49 iters 31125
+best 45 iters 31641
+best 44 iters 33732
+best 40 iters 34917
+best 39 iters 76474
+best 38 iters 376961
+best 35 iters 660228
+best 34 iters 668224
+best 32 iters 674021
+best 29 iters 983227
+best 25 iters 983400
+best 24 iters 985194
+best 6 iters 988109
+n=7 R=3 M=11 seed=101 iters=70200000 best_uncovered=6
+=== cycle 1 cfg 6 2 16 seed 102 2026-12-14T03:16:58+00:00
+best 31 iters 221
+best 30 iters 27229
+best 29 iters 33116
+best 28 iters 36745
+best 27 iters 37097
+best 25 iters 39649
+best 24 iters 39816
+best 17 iters 51047
+best 16 iters 750330
+best 14 iters 751357
+best 12 iters 753400
+best 11 iters 766248
+best 9 iters 1004522
+best 7 iters 6722846
+n=6 R=2 M=16 seed=102 iters=263700000 best_uncovered=7
+=== cycle 1 cfg 6 1 72 seed 103 2026-12-14T03:18:58+00:00
+best 17 iters 1050559
+best 16 iters 1053718
+best 15 iters 1054019
+best 14 iters 1073842
+best 13 iters 4360346
+best 12 iters 6245725
+best 11 iters 6246661
+best 10 iters 6247476
+best 9 iters 6247642
+best 8 iters 6249275
+best 7 iters 6259415
+best 6 iters 10085626
+best 5 iters 10156870
+best 4 iters 195250460
+n=6 R=1 M=72 seed=103 iters=461100000 best_uncovered=4
+=== cycle 2 cfg 7 3 11 seed 104 2026-12-14T03:20:58+00:00
+best 47 iters 25528
+best 46 iters 28743
+best 43 iters 29462
+best 39 iters 33795
+best 36 iters 37480
+best 35 iters 54298
+best 33 iters 74783
+best 31 iters 393528
+best 28 iters 733610
+best 24 iters 1275984
+best 22 iters 1300392
+best 18 iters 1301390
+best 12 iters 1323306
+best 6 iters 1837170
+n=7 R=3 M=11 seed=104 iters=86100000 best_uncovered=6
+=== cycle 2 cfg 6 2 16 seed 105 2026-12-14T03:22:58+00:00
+best 30 iters 13888
+best 29 iters 13895
+best 28 iters 31311
+best 25 iters 31549
+best 23 iters 41748
+best 21 iters 71778
+best 20 iters 81219
+best 19 iters 85027
+best 18 iters 85148
+best 17 iters 85315
+best 14 iters 86485
+best 11 iters 87311
+best 9 iters 89941
+best 7 iters 9688388
+n=6 R=2 M=16 seed=105 iters=245400000 best_uncovered=7
+=== cycle 2 cfg 6 1 72 seed 106 2026-12-14T03:24:58+00:00
+best 16 iters 180019
+best 15 iters 211042
+best 14 iters 220050
+best 13 iters 221093
+best 12 iters 235551
+best 11 iters 237686
+best 10 iters 26052845
+best 9 iters 78531287
+best 8 iters 78532605
+best 7 iters 78532900
+best 6 iters 78534741
+best 5 iters 78535103
+best 3 iters 78535180
+best 2 iters 216459167
+n=6 R=1 M=72 seed=106 iters=334200000 best_uncovered=2
+=== cycle 3 cfg 7 3 11 seed 107 2026-12-14T03:26:59+00:00
+best 51 iters 2707
+best 50 iters 6972
+best 47 iters 19602
+best 46 iters 22959
+best 45 iters 24425
+best 43 iters 27143
+best 39 iters 78584
+best 35 iters 636923
+best 32 iters 2163205
+best 30 iters 2806914
+best 26 iters 2815940
+best 23 iters 2828489
+best 12 iters 3653615
+best 6 iters 6659101
+n=7 R=3 M=11 seed=107 iters=54000000 best_uncovered=6
+=== cycle 3 cfg 6 2 16 seed 108 2026-12-14T03:28:59+00:00
+best 26 iters 20411
+best 25 iters 25793
+best 22 iters 72880
+best 21 iters 99505
+best 20 iters 111883
+best 18 iters 114726
+best 17 iters 116050
+best 16 iters 385380
+best 15 iters 1651725
+best 14 iters 1685409
+best 13 iters 1919445
+best 12 iters 1940290
+best 9 iters 1940949
+best 7 iters 37584704
+n=6 R=2 M=16 seed=108 iters=206100000 best_uncovered=7
+=== cycle 3 cfg 6 1 72 seed 109 2026-12-14T03:30:59+00:00
+best 16 iters 3449211
+best 15 iters 3488629
+best 14 iters 3842625
+best 13 iters 12139963
+best 12 iters 12140121
+best 11 iters 12150225
+best 10 iters 12184313
+best 9 iters 12227843
+best 8 iters 115061020
+best 6 iters 115061220
+best 5 iters 115063361
+best 4 iters 115070394
+best 3 iters 115082894
+best 2 iters 115083861
+n=6 R=1 M=72 seed=109 iters=462000000 best_uncovered=2
+=== cycle 4 cfg 7 3 11 seed 110 2026-12-14T03:32:59+00:00
+best 48 iters 6706
+best 45 iters 7407
+best 44 iters 55054
+best 43 iters 57754
+best 41 iters 58905
+best 39 iters 90838
+best 38 iters 92338
+best 36 iters 378822
+best 34 iters 427699
+best 33 iters 809941
+best 26 iters 824259
+best 15 iters 1552548
+best 12 iters 1553962
+best 6 iters 1901028
+n=7 R=3 M=11 seed=110 iters=86700000 best_uncovered=6
+=== cycle 4 cfg 6 2 16 seed 111 2026-12-14T03:34:59+00:00
+best 23 iters 10117
+best 22 iters 111432
+best 21 iters 115381
+best 20 iters 385741
+best 19 iters 400633
+best 17 iters 407680
+best 16 iters 407699
+best 15 iters 407774
+best 14 iters 408485
+best 13 iters 409109
+best 12 iters 410129
+best 11 iters 445380
+best 9 iters 447822
+best 7 iters 39391480
+n=6 R=2 M=16 seed=111 iters=261300000 best_uncovered=7
+=== cycle 4 cfg 6 1 72 seed 112 2026-12-14T03:36:59+00:00
+best 18 iters 494788
+best 17 iters 2284511
+best 16 iters 2288632
+best 15 iters 2289832
+best 14 iters 2291731
+best 12 iters 2292080
+best 11 iters 2292755
+best 10 iters 2292788
+best 8 iters 2293638
+best 7 iters 2294375
+best 6 iters 2296836
+best 5 iters 2297097
+best 4 iters 2321303
+best 3 iters 2321576
+n=6 R=1 M=72 seed=112 iters=460200000 best_uncovered=3
+=== cycle 5 cfg 7 3 11 seed 113 2026-12-14T03:38:59+00:00
+best 41 iters 14677
+best 40 iters 14832
+best 38 iters 395149
+best 36 iters 397514
+best 34 iters 1318844
+best 33 iters 1594038
+best 31 iters 1598744
+best 29 iters 2741191
+best 28 iters 2741504
+best 25 iters 2741805
+best 19 iters 2741990
+best 18 iters 2746527
+best 15 iters 2747277
+best 6 iters 2762774
+n=7 R=3 M=11 seed=113 iters=86700000 best_uncovered=6
+=== cycle 5 cfg 6 2 16 seed 114 2026-12-14T03:41:00+00:00
+best 30 iters 6318
+best 29 iters 20979
+best 28 iters 21658
+best 25 iters 21743
+best 24 iters 21792
+best 22 iters 22073
+best 21 iters 53527
+best 19 iters 53582
+best 18 iters 53635
+best 15 iters 56969
+best 13 iters 62892
+best 12 iters 63720
+best 9 iters 64423
+best 7 iters 3134540
+n=6 R=2 M=16 seed=114 iters=260100000 best_uncovered=7
+=== cycle 5 cfg 6 1 72 seed 115 2026-12-14T03:43:00+00:00
+best 16 iters 141082
+best 15 iters 143006
+best 14 iters 155600
+best 13 iters 166567
+best 12 iters 40077053
+best 11 iters 43971896
+best 9 iters 43972112
+best 8 iters 43976877
+best 7 iters 43977310
+best 6 iters 43979911
+best 5 iters 43980232
+best 4 iters 43989556
+best 3 iters 43994088
+best 2 iters 436435423
+n=6 R=1 M=72 seed=115 iters=462900000 best_uncovered=2
+=== cycle 6 cfg 7 3 11 seed 116 2026-12-14T03:45:00+00:00
+best 49 iters 5807
+best 45 iters 17901
+best 43 iters 19743
+best 42 iters 19851
+best 40 iters 20750
+best 38 iters 21117
+best 37 iters 21858
+best 34 iters 23493
+best 31 iters 42191
+best 30 iters 446646
+best 28 iters 474396
+best 27 iters 475573
+best 24 iters 477545
+best 6 iters 477676
+n=7 R=3 M=11 seed=116 iters=87600000 best_uncovered=6
+=== cycle 6 cfg 6 2 16 seed 117 2026-12-14T03:47:00+00:00
+best 33 iters 1444
+best 32 iters 3329
+best 31 iters 3603
+best 27 iters 22241
+best 25 iters 45796
+best 24 iters 83872
+best 20 iters 83882
+best 19 iters 122521
+best 18 iters 125481
+best 16 iters 125975
+best 15 iters 367434
+best 12 iters 380606
+best 9 iters 382183
+best 7 iters 3455831
+n=6 R=2 M=16 seed=117 iters=190200000 best_uncovered=7
+=== cycle 6 cfg 6 1 72 seed 118 2026-12-14T03:49:00+00:00
+best 15 iters 1347776
+best 14 iters 1351272
+best 13 iters 2039814
+best 12 iters 2067653
+best 11 iters 44543829
+best 10 iters 52076053
+best 9 iters 72452375
+best 8 iters 72453182
+best 7 iters 72462826
+best 6 iters 72463410
+best 5 iters 75159662
+best 4 iters 75160529
+best 3 iters 75182161
+best 2 iters 188375633
+n=6 R=1 M=72 seed=118 iters=458400000 best_uncovered=2
+DONE
