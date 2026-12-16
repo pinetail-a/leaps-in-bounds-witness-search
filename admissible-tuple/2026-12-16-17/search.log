@@ -1,0 +1,25 @@
+=== N=1170 seed 21 2026-12-16T17:51:00+00:00
+best viol=1 pen=3.561 iters=1646937
+RESULT K=343 N=1170 seed=21 iters=367454914 best_viol=1 best_pen=3.561
+=== N=1170 seed 22 2026-12-16T18:01:00+00:00
+best viol=1 pen=3.611 iters=396127
+RESULT K=343 N=1170 seed=22 iters=368394077 best_viol=1 best_pen=3.611
+=== N=1170 seed 23 2026-12-16T18:11:00+00:00
+best viol=1 pen=3.489 iters=1521693
+RESULT K=343 N=1170 seed=23 iters=360545405 best_viol=1 best_pen=3.489
+=== N=1170 seed 24 2026-12-16T18:21:00+00:00
+best viol=1 pen=3.481 iters=2142869
+RESULT K=343 N=1170 seed=24 iters=368483323 best_viol=1 best_pen=3.481
+=== N=1170 seed 25 2026-12-16T18:31:00+00:00
+best viol=1 pen=3.609 iters=213229
+RESULT K=343 N=1170 seed=25 iters=367495214 best_viol=1 best_pen=3.609
+=== N=1170 seed 26 2026-12-16T18:41:00+00:00
+best viol=1 pen=3.472 iters=3711179
+RESULT K=343 N=1170 seed=26 iters=367456914 best_viol=1 best_pen=3.472
+=== N=1169 seed 31 2026-12-16T18:51:00+00:00
+best viol=1 pen=3.462 iters=4712293
+RESULT K=343 N=1169 seed=31 iters=370467406 best_viol=1 best_pen=3.462
+=== N=1169 seed 32 2026-12-16T19:01:00+00:00
+best viol=1 pen=3.372 iters=1420745
+RESULT K=343 N=1169 seed=32 iters=368806379 best_viol=1 best_pen=3.372
+DONEADM
