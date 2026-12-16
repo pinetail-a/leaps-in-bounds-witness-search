@@ -1,0 +1,25 @@
+=== cayley seed 11 2026-12-16T04:43:19+00:00
+best reached 56/60 tries 116
+RESULT tries=37296634 bestN=56
+=== sa seed 11 2026-12-16T04:48:19+00:00
+RESULT D=8 N=58 seed=11 iters=37196159 best=21
+=== cayley seed 12 2026-12-16T04:53:19+00:00
+best reached 56/60 tries 3661
+RESULT tries=37368549 bestN=56
+=== sa seed 12 2026-12-16T04:58:19+00:00
+RESULT D=8 N=58 seed=12 iters=36958699 best=21
+=== cayley seed 13 2026-12-16T05:03:19+00:00
+best reached 56/60 tries 1590
+RESULT tries=37365458 bestN=56
+=== sa seed 13 2026-12-16T05:08:19+00:00
+RESULT D=8 N=58 seed=13 iters=37355084 best=21
+=== cayley seed 14 2026-12-16T05:13:19+00:00
+best reached 56/60 tries 6584
+RESULT tries=37405191 bestN=56
+=== sa seed 14 2026-12-16T05:18:19+00:00
+RESULT D=8 N=58 seed=14 iters=37387145 best=21
+=== cpsat 2026-12-16T05:23:19+00:00
+gap_integral: 0
+
+UNKNOWN
+DONEDD
