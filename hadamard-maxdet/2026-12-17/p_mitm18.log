@@ -1,0 +1,14 @@
+[2026-12-17T12:30:57+0000] === GS MITM(rejection) group=Z18 secs=25 seed=73101 reps=9 building sampler ===
+[2026-12-17T12:30:57+0000] GS MITM Z18 sampler built: PAF vecs=3456 build=0.1s
+[2026-12-17T12:30:57+0000] gs_mitm_Z18 sol=1 GS new best nu=520 triple=0,13,35 spectrum={0^15,8^49,16^8} seq=+++-++++-++---++++/-+--+-+-+--++++++-/+----+-+-+-++++--+/-+--++-++-++---+++ elapsed=0.0
+[2026-12-17T12:30:57+0000] gs_mitm_Z18 sol=20 GS new best nu=552 triple=56,62,68 spectrum={0^9,8^57,16^6} seq=-+++-+-++-------++/--+++-+++++-++++-+/+++-+--++-++++----/++--++-+-+-+--+--+ elapsed=0.1
+[2026-12-17T12:30:57+0000] SAVED best73_gs_mitm_Z18_GS_552.txt (gs_mitm_Z18 GS seq=-+++-+-++-------++/--+++-+++++-++++-+/+++-+--++-++++----/++--++-+-+-+--+--+)
+[2026-12-17T12:31:11+0000] gs_mitm_Z18 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:31:11+0000] gs_mitm_Z18 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:31:22+0000] GS MITM Z18 attempts=6645727 hitrate=0.001022
+[2026-12-17T12:31:22+0000] gs_mitm_Z18 DONE sols=6789 elapsed=25.0 rate=271.6/s globalBest=552
+[2026-12-17T12:31:22+0000] gs_mitm_Z18 GS best=552 dist: 504^1120 520^5395 536^134 552^140
+[2026-12-17T12:31:22+0000] gs_mitm_Z18 GS^T best=552 dist: 504^43 520^280 536^12 552^4
+[2026-12-17T12:31:22+0000] gs_mitm_Z18 array WTquat hadamard 0/200
+[2026-12-17T12:31:22+0000] gs_mitm_Z18 array Williamson hadamard 0/200
+[2026-12-17T12:31:32+0000] GS MITM Z18 best-seq relative translations (5832 x2 transpose) best=552 dist: 504^2916 520^2916 536^2916 552^2916

@@ -1,0 +1,12 @@
+[2026-12-17T12:30:57+0000] === base sequences BS(9,9) -> T-seq -> GS Z18 secs=25 seed=73104 ===
+[2026-12-17T12:30:57+0000] base_seq9 sol=1 GS new best nu=520 triple=1,2,60 spectrum={0^14,8^52,16^5,24^1} seq=-+-+++-++------++-/-+-+++-++++++++--+/+--+-+-+++--++++--/+--+-+-++-++----++ elapsed=0.0
+[2026-12-17T12:30:57+0000] base_seq9 sol=14 GS new best nu=552 triple=55,61,67 spectrum={0^9,8^57,16^6} seq=-+--++----+---+++-/-+--++---+-+++---+/+++-+--+-+------+-/+++-+--+--++++++-+ elapsed=0.0
+[2026-12-17T12:30:57+0000] SAVED best73_base_seq9_GS_552.txt (base_seq9 GS seq=-+--++----+---+++-/-+--++---+-+++---+/+++-+--+-+------+-/+++-+--+--++++++-+)
+[2026-12-17T12:31:00+0000] base_seq9 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:31:00+0000] base_seq9 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:31:22+0000] BS(9,9) restarts=6961 steps=8296173
+[2026-12-17T12:31:22+0000] base_seq9 DONE sols=6961 elapsed=25.0 rate=278.4/s globalBest=552
+[2026-12-17T12:31:22+0000] base_seq9 GS best=552 dist: 504^1617 520^5147 536^137 552^60
+[2026-12-17T12:31:22+0000] base_seq9 GS^T best=552 dist: 504^74 520^264 536^7 552^3
+[2026-12-17T12:31:22+0000] base_seq9 array WTquat hadamard 0/200
+[2026-12-17T12:31:22+0000] base_seq9 array Williamson hadamard 0/200

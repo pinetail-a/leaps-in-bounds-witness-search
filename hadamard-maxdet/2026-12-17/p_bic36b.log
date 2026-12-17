@@ -1,0 +1,4 @@
+[2026-12-17T12:33:20+0000] === bicirc [[A,B],[-B^T,A^T]] group=Z36 secs=25 seed=73122 reps=18 ===
+[2026-12-17T12:33:45+0000] bicirc Z36 DONE sols=0 restarts=40 steps=80000000 elapsed=25.1 rate=0.0/s best=-1 bestseq=
+[2026-12-17T12:33:45+0000] bicirc Z36 nu dist: 
+[2026-12-17T12:33:45+0000] bicirc Z36 ^T (every 10th) nu dist: 

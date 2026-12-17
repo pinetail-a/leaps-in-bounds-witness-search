@@ -1,0 +1,54 @@
+[2026-12-17T12:35:57+0000] === bicirc ILS [[A,B],[-B^T,A^T]] group=Z6xZ6 secs=800 seed=73231 reps=19 ===
+[2026-12-17T12:36:26+0000] bicircILS Z6xZ6 sol=1 new best nu=520 spectrum={0^15,8^49,16^8} seq=--+-+---+++++-+---+--+++++-++++-++-+/+-++--+-+++---+++--+----+--++------+ elapsed=29.5
+[2026-12-17T12:36:58+0000] bicircILS Z6xZ6 progress sols=2 restarts=29 iters=5602182 elapsed=61 best=520 bestE=0 dist: 392^1 520^1
+[2026-12-17T12:38:00+0000] bicircILS Z6xZ6 progress sols=4 restarts=58 iters=11274556 elapsed=123 best=520 bestE=0 dist: 392^1 504^2 520^1
+[2026-12-17T12:39:01+0000] bicircILS Z6xZ6 progress sols=6 restarts=88 iters=16910567 elapsed=184 best=520 bestE=0 dist: 392^1 504^4 520^1
+[2026-12-17T12:40:01+0000] bicircILS Z6xZ6 progress sols=9 restarts=118 iters=22525447 elapsed=244 best=520 bestE=0 dist: 392^1 456^1 504^6 520^1
+[2026-12-17T12:41:03+0000] bicircILS Z6xZ6 progress sols=12 restarts=148 iters=28215390 elapsed=306 best=520 bestE=0 dist: 392^1 456^1 504^7 520^3
+[2026-12-17T12:42:04+0000] bicircILS Z6xZ6 progress sols=18 restarts=180 iters=34032407 elapsed=367 best=520 bestE=0 dist: 392^1 456^1 504^10 520^6
+[2026-12-17T12:43:07+0000] bicircILS Z6xZ6 progress sols=23 restarts=211 iters=39921864 elapsed=430 best=520 bestE=0 dist: 392^2 456^1 488^1 504^13 520^6
+[2026-12-17T12:44:08+0000] bicircILS Z6xZ6 progress sols=24 restarts=241 iters=45871863 elapsed=491 best=520 bestE=0 dist: 392^3 456^1 488^1 504^13 520^6
+[2026-12-17T12:45:10+0000] bicircILS Z6xZ6 progress sols=25 restarts=271 iters=51789470 elapsed=553 best=520 bestE=0 dist: 392^3 456^1 488^1 504^14 520^6
+[2026-12-17T12:46:11+0000] bicircILS Z6xZ6 progress sols=30 restarts=303 iters=57544890 elapsed=614 best=520 bestE=0 dist: 392^3 456^1 488^1 504^17 520^8
+[2026-12-17T12:47:13+0000] bicircILS Z6xZ6 progress sols=37 restarts=335 iters=63338495 elapsed=676 best=520 bestE=0 dist: 392^3 456^1 488^1 504^23 520^9
+[2026-12-17T12:48:14+0000] bicircILS Z6xZ6 progress sols=38 restarts=364 iters=68955671 elapsed=737 best=520 bestE=0 dist: 392^3 456^1 488^1 504^24 520^9
+[2026-12-17T12:49:16+0000] bicircILS Z6xZ6 progress sols=42 restarts=396 iters=74731032 elapsed=799 best=520 bestE=0 dist: 392^3 456^1 488^3 504^25 520^10
+[2026-12-17T12:49:17+0000] bicircILS Z6xZ6 DONE sols=42 restarts=397 iters=74931032 elapsed=800.4 rate=0.05/s best=520 bestE=0 bestseq=--+-+---+++++-+---+--+++++-++++-++-+/+-++--+-+++---+++--+----+--++------+
+[2026-12-17T12:49:17+0000] bicircILS Z6xZ6 nu dist: 392^3 456^1 488^3 504^25 520^10
+[2026-12-17T12:49:17+0000] bicircILS Z6xZ6 ^T (every 10th) nu dist: 504^2 520^2
+[2026-12-17T12:49:17+0000] === bicirc ILS [[A,B],[-B^T,A^T]] group=Z36 secs=800 seed=73232 reps=18 ===
+[2026-12-17T12:50:18+0000] bicircILS Z36 progress sols=0 restarts=29 iters=5800000 elapsed=61 best=-1 bestE=16 dist: 
+[2026-12-17T12:51:20+0000] bicircILS Z36 progress sols=0 restarts=59 iters=11800000 elapsed=122 best=-1 bestE=16 dist: 
+[2026-12-17T12:52:20+0000] bicircILS Z36 progress sols=0 restarts=89 iters=17800000 elapsed=183 best=-1 bestE=16 dist: 
+[2026-12-17T12:53:21+0000] bicircILS Z36 progress sols=0 restarts=120 iters=24000000 elapsed=244 best=-1 bestE=16 dist: 
+[2026-12-17T12:54:22+0000] bicircILS Z36 progress sols=0 restarts=151 iters=30200000 elapsed=305 best=-1 bestE=16 dist: 
+[2026-12-17T12:55:23+0000] bicircILS Z36 progress sols=0 restarts=181 iters=36200000 elapsed=365 best=-1 bestE=16 dist: 
+[2026-12-17T12:56:24+0000] bicircILS Z36 progress sols=0 restarts=212 iters=42400000 elapsed=427 best=-1 bestE=16 dist: 
+[2026-12-17T12:57:25+0000] bicircILS Z36 progress sols=0 restarts=242 iters=48400000 elapsed=487 best=-1 bestE=16 dist: 
+[2026-12-17T12:58:26+0000] bicircILS Z36 progress sols=0 restarts=273 iters=54600000 elapsed=549 best=-1 bestE=16 dist: 
+[2026-12-17T12:59:28+0000] bicircILS Z36 progress sols=0 restarts=304 iters=60800000 elapsed=611 best=-1 bestE=16 dist: 
+[2026-12-17T13:00:29+0000] bicircILS Z36 progress sols=0 restarts=334 iters=66800000 elapsed=671 best=-1 bestE=16 dist: 
+[2026-12-17T13:01:30+0000] bicircILS Z36 progress sols=0 restarts=365 iters=73000000 elapsed=733 best=-1 bestE=16 dist: 
+[2026-12-17T13:02:31+0000] bicircILS Z36 progress sols=0 restarts=395 iters=79000000 elapsed=794 best=-1 bestE=16 dist: 
+[2026-12-17T13:02:39+0000] bicircILS Z36 DONE sols=0 restarts=399 iters=79800000 elapsed=801.2 rate=0.00/s best=-1 bestE=16 bestseq=
+[2026-12-17T13:02:39+0000] bicircILS Z36 nu dist: 
+[2026-12-17T13:02:39+0000] bicircILS Z36 ^T (every 10th) nu dist: 
+[2026-12-17T13:02:39+0000] === bicirc ILS [[A,B],[-B^T,A^T]] group=Z12xZ3 secs=400 seed=73233 reps=18 ===
+[2026-12-17T13:02:45+0000] bicircILS Z12xZ3 sol=1 new best nu=488 spectrum={0^21,8^41,16^10} seq=-+-+----++-+-++++-++-++-+++---++-+++/+-+-+++--+---++++++++--++++---+-++-- elapsed=6.9
+[2026-12-17T13:03:13+0000] bicircILS Z12xZ3 sol=2 new best nu=504 spectrum={0^18,8^45,16^9} seq=++---+-+++++++-+++-+-++----++---+-++/--+---+++---+++--+-+-++-----+-++--+- elapsed=34.7
+[2026-12-17T13:03:40+0000] bicircILS Z12xZ3 progress sols=2 restarts=33 iters=6331010 elapsed=61 best=504 bestE=0 dist: 488^1 504^1
+[2026-12-17T13:04:41+0000] bicircILS Z12xZ3 progress sols=4 restarts=66 iters=12716610 elapsed=123 best=504 bestE=0 dist: 488^1 504^3
+[2026-12-17T13:05:42+0000] bicircILS Z12xZ3 progress sols=5 restarts=99 iters=19162632 elapsed=184 best=504 bestE=0 dist: 488^1 504^4
+[2026-12-17T13:06:43+0000] bicircILS Z12xZ3 progress sols=5 restarts=131 iters=25562632 elapsed=244 best=504 bestE=0 dist: 488^1 504^4
+[2026-12-17T13:07:44+0000] bicircILS Z12xZ3 progress sols=6 restarts=163 iters=31803625 elapsed=306 best=504 bestE=0 dist: 488^1 504^5
+[2026-12-17T13:08:45+0000] bicircILS Z12xZ3 progress sols=9 restarts=195 iters=37879302 elapsed=366 best=504 bestE=0 dist: 488^1 504^8
+[2026-12-17T13:09:19+0000] bicircILS Z12xZ3 DONE sols=9 restarts=212 iters=41279302 elapsed=400.7 rate=0.02/s best=504 bestE=0 bestseq=++---+-+++++++-+++-+-++----++---+-++/--+---+++---+++--+-+-++-----+-++--+-
+[2026-12-17T13:09:19+0000] bicircILS Z12xZ3 nu dist: 488^1 504^8
+[2026-12-17T13:09:19+0000] bicircILS Z12xZ3 ^T (every 10th) nu dist: 
+[2026-12-17T13:09:19+0000] === direct 3-normalized SA target nu=584 secs=400 seed=73234 ===
+[2026-12-17T13:10:35+0000] direct584 progress restarts=4 steps=12000000 elapsed=75 bestE=26976
+[2026-12-17T13:11:50+0000] direct584 progress restarts=8 steps=24000000 elapsed=151 bestE=26656
+[2026-12-17T13:13:06+0000] direct584 progress restarts=12 steps=36000000 elapsed=227 bestE=26560
+[2026-12-17T13:14:21+0000] direct584 progress restarts=16 steps=48000000 elapsed=301 bestE=26560
+[2026-12-17T13:15:35+0000] direct584 progress restarts=20 steps=60000000 elapsed=376 bestE=26256
+[2026-12-17T13:16:05+0000] direct584 DONE restarts=22 steps=66000000 elapsed=405.3 bestE=26256 (E=0 needed)

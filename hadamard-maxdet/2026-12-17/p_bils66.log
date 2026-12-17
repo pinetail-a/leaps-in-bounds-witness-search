@@ -1,0 +1,5 @@
+[2026-12-17T12:35:01+0000] === bicirc ILS [[A,B],[-B^T,A^T]] group=Z6xZ6 secs=30 seed=73132 reps=19 ===
+[2026-12-17T12:35:07+0000] bicircILS Z6xZ6 sol=1 new best nu=504 spectrum={0^18,8^45,16^9} seq=--++---+-++++--+--++-+-+---++---+---/--+----+++---+++-++--+-+--+----+--++ elapsed=6.7
+[2026-12-17T12:35:31+0000] bicircILS Z6xZ6 DONE sols=4 restarts=16 iters=2757890 elapsed=30.6 rate=0.13/s best=504 bestE=0 bestseq=--++---+-++++--+--++-+-+---++---+---/--+----+++---+++-++--+-+--+----+--++
+[2026-12-17T12:35:31+0000] bicircILS Z6xZ6 nu dist: 504^4
+[2026-12-17T12:35:31+0000] bicircILS Z6xZ6 ^T (every 10th) nu dist: 

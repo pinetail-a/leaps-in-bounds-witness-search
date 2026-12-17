@@ -1,0 +1,533 @@
+=== n=65 3-normalized search merged log 2026-12-17T12:11:05+00:00 ===
+Incumbent mu=152 (nu=480). Cap nu<=496; nu near top in {...,448,464,480,496}; record needs nu=496 (mu=156), not merely nu>=484.
+NOTE: driver received SIGTERM after ~29.5 min (planned ~35 min); streams A/B/C/D were interrupted in GS-MITM-Z16 / doubling / GS-MITM-Z4xZ2xZ2 / symSA-Z4xZ4 respectively. Counts below are from last progress lines for interrupted segments. Short probes before the main run are summarized in notes65.md.
+----- stream A (search65_streamA.log) -----
+[2026-12-17T11:40:54+0000] === deterministic families seed=12345 ===
+THEORY cap nu<=496; nu in {...,448,464,480,496} near top; record needs nu=496 (mu=156); incumbent mu=152 (nu=480)
+[2026-12-17T11:40:54+0000] Sylvester64 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:40:54+0000] Kron_H8xH8 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:40:54+0000] Kron_Syl16xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:40:54+0000] Kron_Paley32xH2 hadamard=1 triples=41664 nu_max=256 mu=96.0 best_triple=0,2,4 spectrum={0^48,16^16}
+[2026-12-17T11:40:54+0000] Kron_Syl32xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:16+0000] BentMM random pi,g N=20000 nu dist: 64^5378 128^9293 256^5329 best=256
+[2026-12-17T11:41:17+0000] BentMonomial GF64 Tr(a x^d): 582/3906 Hadamard, nu dist: 64^420 256^162 examples: d=3,a=2:nu64 d=3,a=4:nu64 d=3,a=6:nu64 d=3,a=7:nu64 d=3,a=9:nu64 d=3,a=10:nu64 d=3,a=11:nu64 d=3,a=12:nu64 d=3,a=16:nu64 d=3,a=19:nu64 d=3,a=20:nu64 d=3,a=21:nu64 d=3,a=26:nu64 d=3,a=27:nu64 d=3,a=28:nu64
+[2026-12-17T11:41:44+0000] Williamson m=16 exhaustive: 1296 quads (sorted seq indices, a0 sign free; per-seq sign flips already in enumeration)
+[2026-12-17T11:41:44+0000]   GSsym best=320 dist: 288^100 304^128 320^1068 bestseq=-+-++-------++-+/-+-++-------++-+/-+--++-----++--+/-+--++-----++--+
+[2026-12-17T11:41:44+0000]   GSsym^T best=320 dist: 288^100 304^128 320^1068 bestseq=-+-++-------++-+/-+-++-------++-+/-+--++-----++--+/-+--++-----++--+
+[2026-12-17T11:41:44+0000]   Williamson best=256 dist: 192^336 256^960 bestseq=-+-++-------++-+/-+-++-------++-+/-+--++-----++--+/-++-+++---+++-++
+[2026-12-17T11:41:44+0000]   Williamson^T best=256 dist: 192^336 256^960 bestseq=-+-++-------++-+/-+-++-------++-+/-+--++-----++--+/-++-+++---+++-++
+[2026-12-17T11:41:44+0000]   GSsym random relative shifts (16/quad) best=384 dist: 288^805 304^994 320^8584 368^1650 384^8703
+[2026-12-17T11:41:44+0000] Williamson m=4 ordered quads=256 (first 40 used as H16 bases)
+[2026-12-17T11:41:44+0000] Kron_Syl16xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_0xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_1xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_2xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_3xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_4xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_5xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_6xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_7xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_8xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_9xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_10xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_11xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_12xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_13xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_14xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_15xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_16xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_17xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_18xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_19xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_1xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_2xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_3xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_4xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_5xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_6xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_7xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_8xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_9xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_10xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_11xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_12xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_13xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_14xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_15xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_16xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_17xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_18xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_19xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_20xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_21xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_22xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_23xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_24xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_25xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_26xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_27xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_28xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_29xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_30xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_31xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_32xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_33xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_34xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_35xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_36xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_37xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_38xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_39xH4 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_40xH4 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kronecker H16xH4: 61 bases best=128 (Will16_2) dist: 64^41 128^20
+[2026-12-17T11:41:44+0000] Kron_Syl32xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Paley32xH2 hadamard=1 triples=41664 nu_max=256 mu=96.0 best_triple=0,2,4 spectrum={0^48,16^16}
+[2026-12-17T11:41:44+0000] Kron_Paley32TxH2 hadamard=1 triples=41664 nu_max=256 mu=96.0 best_triple=0,2,4 spectrum={0^48,16^16}
+[2026-12-17T11:41:44+0000] Kron_Syl16xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_0xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_1xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_2xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_3xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_4xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_5xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_6xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_7xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_8xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_9xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_10xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_11xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_12xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_13xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_14xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_15xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_16xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_17xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_18xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_BentMM16_19xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_1xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_2xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_3xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_4xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_5xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_6xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_7xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_8xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_9xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_10xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_11xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_12xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_13xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_14xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_15xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_16xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_17xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_18xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_19xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_20xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_21xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_22xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_23xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_24xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_25xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_26xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_27xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_28xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_29xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_30xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_31xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_32xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_33xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_34xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_35xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_36xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_37xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kron_Will16_38xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_39xH2xH2 hadamard=1 triples=41664 nu_max=128 mu=64.0 best_triple=0,4,16 spectrum={0^60,32^4}
+[2026-12-17T11:41:44+0000] Kron_Will16_40xH2xH2 hadamard=1 triples=41664 nu_max=64 mu=48.0 best_triple=0,1,2 spectrum={0^63,64^1}
+[2026-12-17T11:41:44+0000] Kronecker H32xH2: 64 bases best=256 (Paley32) dist: 64^42 128^20 256^2
+[2026-12-17T11:41:46+0000] Weave 8x8 mode=row N=2000 nu dist: 128^113 160^1887
+[2026-12-17T11:41:48+0000] Weave 8x8 mode=col N=2000 nu dist: 288^6 320^89 352^1735 384^170
+[2026-12-17T11:41:51+0000] Weave 16x4 mode=row N=2000 nu dist: 64^1 128^1999
+[2026-12-17T11:41:53+0000] Weave 16x4 mode=col N=2000 nu dist: 64^2 128^40 160^146 176^18 192^818 208^506 224^456 256^14
+[2026-12-17T11:41:56+0000] Weave 4x16 mode=row N=2000 nu dist: 224^1037 256^963
+[2026-12-17T11:41:58+0000] Weave 4x16 mode=col N=2000 nu dist: 256^2000
+[2026-12-17T11:42:00+0000] Weave 32x2Paley mode=row N=2000 nu dist: 256^2000
+[2026-12-17T11:42:03+0000] Weave 32x2Paley mode=col N=2000 nu dist: 256^2000
+[2026-12-17T11:42:05+0000] Weave 2x32Paley mode=row N=2000 nu dist: 320^1571 336^429
+[2026-12-17T11:42:07+0000] Weave 2x32Paley mode=col N=2000 nu dist: 432^350 448^1583 464^67
+[2026-12-17T11:42:10+0000] Weave 2x32Syl mode=row N=2000 nu dist: 288^92 304^1607 320^301
+[2026-12-17T11:42:12+0000] Weave 2x32Syl mode=col N=2000 nu dist: 128^2000
+[2026-12-17T11:42:12+0000] === deterministic done ===
+[2026-12-17T11:42:12+0000] === GS SA group=Z16 secs=600 seed=31001 reps=8 ===
+[2026-12-17T11:42:12+0000] GS SA Z16 sol=1 new best nu=432 triple=3,6,49 spectrum={0^15,8^44,16^5} seq=+---+++-+-++++-+/-+--+-----+++-+-/-++----+-++--+--/++++-++---+-+-++ elapsed=0.0
+[2026-12-17T11:42:12+0000] GS SA Z16 sol=17 new best nu=448 triple=51,53,62 spectrum={0^12,8^48,16^4} seq=--++++++--++-+-+/++-+--++++--++-+/-+-+++-+++--+-++/+-++--------+++- elapsed=0.2
+[2026-12-17T11:42:26+0000] GS SA Z16 sol=847 new best nu=464 triple=17,40,57 spectrum={0^9,8^52,16^3} seq=+--+++-++++--+-+/+-+---+----+-++-/+-+++++--+--+++-/+++-+++++----++- elapsed=14.0
+[2026-12-17T11:52:12+0000] GS SA Z16 DONE sols=33880 steps=2579822297 elapsed=600.0 rate=56.5/s best=464 bestseq=+--+++-++++--+-+/+-+---+----+-++-/+-+++++--+--+++-/+++-+++++----++-
+[2026-12-17T11:52:12+0000] GS SA Z16 nu dist: 304^2 320^8 384^11 400^29 416^1279 432^30585 448^1926 464^40
+[2026-12-17T11:52:12+0000] GS SA Z16 GS^T (every 10th) nu dist: 320^2 400^3 416^131 432^3071 448^180 464^1
+[2026-12-17T11:52:12+0000] === GS MITM group=Z16 secs=1500 seed=31002 reps=8 building sampler ===
+[2026-12-17T11:52:13+0000] GS MITM Z16 sampler built: PAF vecs=1065 vector quads=197862 seq quads=3.643898e+12 build=1.1s
+[2026-12-17T11:52:13+0000] GS MITM Z16 trial=1 new best nu=432 triple=0,13,24 spectrum={0^15,8^44,16^5} seq=-++++-++---++---/-++----+-+++-+-+/--+---++++-++--+/-+------+-+--+-- elapsed=0.0
+[2026-12-17T11:52:13+0000] GS MITM Z16 trial=3 new best nu=448 triple=16,35,41 spectrum={0^12,8^48,16^4} seq=-++----+--+-+-+-/---++++---+---+-/+-+--+--+++-++++/--+--+----+++-+- elapsed=0.0
+[2026-12-17T11:52:14+0000] GS MITM Z16 trial=806 new best nu=464 triple=0,17,50 spectrum={0^9,8^52,16^3} seq=+--++++-----+---/+-+-+------+++--/+-----+--+++--+-/--++--+--+--+-+- elapsed=0.9
+[2026-12-17T11:53:13+0000] GS MITM Z16 progress trials=54575 elapsed=60 rate=910/s best=464 dist: 304^3 320^11 384^5 400^58 416^2030 432^49323 448^3077 464^68
+[2026-12-17T11:54:13+0000] GS MITM Z16 progress trials=108588 elapsed=120 rate=905/s best=464 dist: 304^4 320^21 384^20 400^113 416^4171 432^97983 448^6138 464^138
+[2026-12-17T11:55:13+0000] GS MITM Z16 progress trials=162507 elapsed=180 rate=903/s best=464 dist: 304^9 320^35 384^35 400^175 416^6321 432^146545 448^9184 464^203
+[2026-12-17T11:56:13+0000] GS MITM Z16 progress trials=216713 elapsed=240 rate=903/s best=464 dist: 304^14 320^49 384^47 400^221 416^8332 432^195577 448^12208 464^265
+[2026-12-17T11:57:13+0000] GS MITM Z16 progress trials=271800 elapsed=300 rate=906/s best=464 dist: 304^18 320^59 384^57 400^271 416^10492 432^245329 448^15234 464^340
+[2026-12-17T11:58:13+0000] GS MITM Z16 progress trials=324962 elapsed=360 rate=903/s best=464 dist: 304^22 320^63 384^69 400^327 416^12517 432^293290 448^18268 464^406
+[2026-12-17T11:59:13+0000] GS MITM Z16 progress trials=379741 elapsed=420 rate=904/s best=464 dist: 304^26 320^76 384^80 400^393 416^14678 432^342669 448^21333 464^486
+[2026-12-17T12:00:13+0000] GS MITM Z16 progress trials=433720 elapsed=480 rate=904/s best=464 dist: 304^31 320^87 384^91 400^458 416^16819 432^391240 448^24433 464^561
+[2026-12-17T12:01:13+0000] GS MITM Z16 progress trials=487599 elapsed=540 rate=903/s best=464 dist: 304^35 320^99 384^103 400^522 416^18924 432^439756 448^27535 464^625
+[2026-12-17T12:02:13+0000] GS MITM Z16 progress trials=540890 elapsed=600 rate=901/s best=464 dist: 304^39 320^110 384^113 400^584 416^21069 432^487783 448^30501 464^691
+[2026-12-17T12:03:13+0000] GS MITM Z16 progress trials=591643 elapsed=660 rate=896/s best=464 dist: 304^42 320^123 368^1 384^127 400^640 416^23041 432^533569 448^33336 464^764
+[2026-12-17T12:04:13+0000] GS MITM Z16 progress trials=644233 elapsed=720 rate=895/s best=464 dist: 304^46 320^135 368^1 384^140 400^703 416^25082 432^581024 448^36271 464^831
+[2026-12-17T12:05:13+0000] GS MITM Z16 progress trials=697251 elapsed=780 rate=894/s best=464 dist: 304^50 320^150 368^1 384^152 400^755 416^27177 432^628788 448^39287 464^891
+[2026-12-17T12:06:13+0000] GS MITM Z16 progress trials=749402 elapsed=840 rate=892/s best=464 dist: 304^53 320^164 368^1 384^163 400^814 416^29194 432^675790 448^42279 464^944
+[2026-12-17T12:07:13+0000] GS MITM Z16 progress trials=800670 elapsed=900 rate=890/s best=464 dist: 288^1 304^55 320^170 368^1 384^181 400^873 416^31168 432^722020 448^45177 464^1024
+[2026-12-17T12:08:13+0000] GS MITM Z16 progress trials=853514 elapsed=960 rate=889/s best=464 dist: 288^1 304^62 320^176 368^1 384^191 400^929 416^33211 432^769638 448^48215 464^1090
+[2026-12-17T12:09:13+0000] GS MITM Z16 progress trials=903438 elapsed=1020 rate=886/s best=464 dist: 288^1 304^69 320^190 368^1 384^197 400^972 416^35178 432^814617 448^51060 464^1153
+[2026-12-17T12:10:13+0000] GS MITM Z16 progress trials=954939 elapsed=1080 rate=884/s best=464 dist: 288^2 304^73 320^200 368^1 384^205 400^1032 416^37166 432^860986 448^54054 464^1220
+----- stream B (search65_streamB.log) -----
+[2026-12-17T11:40:54+0000] === doubling [[A,B],[A,-B]] secs=2100 seed=32001 ===
+[2026-12-17T11:40:54+0000] GS32 sampler: PAF vecs=18 vector quads=150 seq quads=6.733824e+06
+[2026-12-17T11:40:54+0000] doubling trial=1 type=GS32/GS32Eq new best nu=432 triple=0,11,25 spectrum={0^15,8^44,16^5} A=GS32seq=+-+++---/+++--+--/+-+-----/----+--+ B=GS32seq=+-+--++-/--+-+---/-+++--+-/++--++++ Bequiv[rp=28,17,2,29,11,27,21,25,20,16,1,14,31,7,18,15,13,6,10,26,4,9,19,0,5,23,30,12,22,8,24,3, cp=13,25,3,22,23,5,7,27,29,30,8,26,9,20,21,10,16,0,12,11,1,14,24,6,2,18,28,19,17,31,15,4, colSign=505851757] elapsed=0.0
+[2026-12-17T11:40:54+0000] doubling trial=4 type=Paley/PaleyEq new best nu=448 triple=1,7,30 spectrum={0^12,8^48,16^4} A=Paley32 B=Paley32 Bequiv[rp=1,15,22,5,30,0,13,21,18,2,31,4,17,28,3,9,14,8,23,7,10,29,11,19,6,24,20,25,26,12,27,16, cp=4,17,10,15,14,2,31,22,9,3,12,20,0,26,19,18,27,16,24,21,23,13,1,28,5,11,7,25,6,29,30,8, colSign=2686441038] elapsed=0.0
+[2026-12-17T11:40:54+0000] doubling trial=65 type=Paley/PaleyEq new best nu=464 triple=6,21,22 spectrum={0^9,8^52,16^3} A=Paley32 B=Paley32 Bequiv[rp=15,27,24,9,20,14,29,28,21,18,19,23,22,12,31,17,30,7,11,3,4,1,26,2,8,6,10,16,5,0,25,13, cp=24,8,17,15,0,21,22,13,5,28,6,31,27,1,9,2,18,29,12,25,11,7,19,3,16,4,10,30,14,23,20,26, colSign=1379822016] elapsed=0.0
+[2026-12-17T11:41:04+0000] doubling trial=10404 type=GS32/PaleyEq new best nu=480 triple=19,22,24 spectrum={0^6,8^56,16^2} A=GS32seq=++++--++/+-++--+-/----+-+-/--+--+++ B=Paley32 Bequiv[rp=11,19,30,1,21,9,22,6,24,18,27,7,28,10,0,17,31,3,4,20,5,23,16,2,29,13,26,25,12,15,8,14, cp=0,5,23,31,15,21,9,20,29,27,1,30,2,24,28,11,18,16,14,25,3,7,4,19,13,17,26,8,10,12,6,22, colSign=760575865] elapsed=10.7
+[2026-12-17T11:41:04+0000] SAVED best65_doubling_480.txt (doubling GS32/PaleyEq A=GS32seq=++++--++/+-++--+-/----+-+-/--+--+++ B=Paley32 Bequiv[rp=11,19,30,1,21,9,22,6,24,18,27,7,28,10,0,17,31,3,4,20,5,23,16,2,29,13,26,25,12,15,8,14, cp=0,5,23,31,15,21,9,20,29,27,1,30,2,24,28,11,18,16,14,25,3,7,4,19,13,17,26,8,10,12,6,22, colSign=760575865])
+[2026-12-17T11:41:54+0000] doubling progress trials=57861 elapsed=60 rate=964/s best=480
+[2026-12-17T11:41:54+0000]   Paley/PaleyEq trials=23644 best=464 dist: 432^4165 448^18545 464^934
+[2026-12-17T11:41:54+0000]   Paley/SylEq trials=1160 best=320 dist: 320^1160
+[2026-12-17T11:41:54+0000]   Syl/PaleyEq trials=1199 best=320 dist: 320^1199
+[2026-12-17T11:41:54+0000]   GS32/GS32Eq trials=5908 best=464 dist: 368^2 384^8 400^50 416^697 432^4241 448^886 464^24
+[2026-12-17T11:41:54+0000]   Paley/GS32Eq trials=11802 best=464 dist: 416^140 432^6266 448^5224 464^172
+[2026-12-17T11:41:54+0000]   GS32/PaleyEq trials=11759 best=480 dist: 416^108 432^6371 448^5129 464^150 480^1
+[2026-12-17T11:41:54+0000]   Weave32/Weave32Eq trials=1207 best=256 dist: 256^1207
+[2026-12-17T11:41:54+0000]   Kron32/PaleyEq trials=1182 best=320 dist: 320^1182
+[2026-12-17T11:42:54+0000] doubling progress trials=117382 elapsed=120 rate=978/s best=480
+[2026-12-17T11:42:54+0000]   Paley/PaleyEq trials=47886 best=464 dist: 432^8399 448^37575 464^1912
+[2026-12-17T11:42:54+0000]   Paley/SylEq trials=2358 best=320 dist: 320^2358
+[2026-12-17T11:42:54+0000]   Syl/PaleyEq trials=2415 best=320 dist: 320^2415
+[2026-12-17T11:42:54+0000]   GS32/GS32Eq trials=11924 best=464 dist: 368^3 384^14 400^105 416^1455 432^8540 448^1759 464^48
+[2026-12-17T11:42:54+0000]   Paley/GS32Eq trials=24063 best=464 dist: 416^258 432^12818 448^10638 464^349
+[2026-12-17T11:42:54+0000]   GS32/PaleyEq trials=23897 best=480 dist: 416^250 432^12811 448^10494 464^341 480^1
+[2026-12-17T11:42:54+0000]   Weave32/Weave32Eq trials=2425 best=256 dist: 256^2425
+[2026-12-17T11:42:54+0000]   Kron32/PaleyEq trials=2414 best=320 dist: 320^2414
+[2026-12-17T11:43:54+0000] doubling progress trials=177271 elapsed=180 rate=985/s best=480
+[2026-12-17T11:43:54+0000]   Paley/PaleyEq trials=72277 best=464 dist: 432^12636 448^56760 464^2881
+[2026-12-17T11:43:54+0000]   Paley/SylEq trials=3521 best=320 dist: 320^3521
+[2026-12-17T11:43:54+0000]   Syl/PaleyEq trials=3599 best=320 dist: 320^3599
+[2026-12-17T11:43:54+0000]   GS32/GS32Eq trials=18084 best=464 dist: 368^5 384^20 400^139 416^2254 432^12963 448^2636 464^67
+[2026-12-17T11:43:54+0000]   Paley/GS32Eq trials=36415 best=480 dist: 416^397 432^19308 448^16211 464^498 480^1
+[2026-12-17T11:43:54+0000]   GS32/PaleyEq trials=36086 best=480 dist: 416^372 432^19291 448^15915 464^507 480^1
+[2026-12-17T11:43:54+0000]   Weave32/Weave32Eq trials=3648 best=256 dist: 256^3648
+[2026-12-17T11:43:54+0000]   Kron32/PaleyEq trials=3641 best=320 dist: 320^3641
+[2026-12-17T11:44:54+0000] doubling progress trials=238324 elapsed=240 rate=993/s best=480
+[2026-12-17T11:44:54+0000]   Paley/PaleyEq trials=97169 best=464 dist: 432^16979 448^76308 464^3882
+[2026-12-17T11:44:54+0000]   Paley/SylEq trials=4708 best=320 dist: 320^4708
+[2026-12-17T11:44:54+0000]   Syl/PaleyEq trials=4904 best=320 dist: 320^4904
+[2026-12-17T11:44:54+0000]   GS32/GS32Eq trials=24435 best=480 dist: 368^8 384^25 400^183 416^3058 432^17549 448^3531 464^80 480^1
+[2026-12-17T11:44:54+0000]   Paley/GS32Eq trials=48796 best=480 dist: 416^526 432^25790 448^21804 464^674 480^2
+[2026-12-17T11:44:54+0000]   GS32/PaleyEq trials=48452 best=480 dist: 416^499 432^25794 448^21486 464^670 480^3
+[2026-12-17T11:44:54+0000]   Weave32/Weave32Eq trials=4979 best=256 dist: 256^4979
+[2026-12-17T11:44:54+0000]   Kron32/PaleyEq trials=4881 best=320 dist: 320^4881
+[2026-12-17T11:45:54+0000] doubling progress trials=299145 elapsed=300 rate=997/s best=480
+[2026-12-17T11:45:54+0000]   Paley/PaleyEq trials=122098 best=464 dist: 432^21206 448^96005 464^4887
+[2026-12-17T11:45:54+0000]   Paley/SylEq trials=5933 best=320 dist: 320^5933
+[2026-12-17T11:45:54+0000]   Syl/PaleyEq trials=6150 best=320 dist: 320^6150
+[2026-12-17T11:45:54+0000]   GS32/GS32Eq trials=30605 best=480 dist: 368^8 384^34 400^226 416^3822 432^21974 448^4438 464^102 480^1
+[2026-12-17T11:45:54+0000]   Paley/GS32Eq trials=61229 best=480 dist: 416^649 432^32455 448^27297 464^826 480^2
+[2026-12-17T11:45:54+0000]   GS32/PaleyEq trials=60874 best=480 dist: 416^611 432^32402 448^27011 464^847 480^3
+[2026-12-17T11:45:54+0000]   Weave32/Weave32Eq trials=6192 best=256 dist: 256^6192
+[2026-12-17T11:45:54+0000]   Kron32/PaleyEq trials=6064 best=320 dist: 320^6064
+[2026-12-17T11:46:54+0000] doubling progress trials=359940 elapsed=360 rate=1000/s best=480
+[2026-12-17T11:46:54+0000]   Paley/PaleyEq trials=146960 best=464 dist: 432^25536 448^115444 464^5980
+[2026-12-17T11:46:54+0000]   Paley/SylEq trials=7118 best=320 dist: 320^7118
+[2026-12-17T11:46:54+0000]   Syl/PaleyEq trials=7440 best=320 dist: 320^7440
+[2026-12-17T11:46:54+0000]   GS32/GS32Eq trials=36713 best=480 dist: 368^9 384^41 400^272 416^4586 432^26386 448^5295 464^123 480^1
+[2026-12-17T11:46:54+0000]   Paley/GS32Eq trials=73750 best=480 dist: 416^774 432^39065 448^32886 464^1022 480^3
+[2026-12-17T11:46:54+0000]   GS32/PaleyEq trials=73218 best=480 dist: 416^738 432^39005 448^32450 464^1022 480^3
+[2026-12-17T11:46:54+0000]   Weave32/Weave32Eq trials=7454 best=256 dist: 256^7454
+[2026-12-17T11:46:54+0000]   Kron32/PaleyEq trials=7287 best=320 dist: 320^7287
+[2026-12-17T11:47:54+0000] doubling progress trials=419291 elapsed=420 rate=998/s best=480
+[2026-12-17T11:47:54+0000]   Paley/PaleyEq trials=171385 best=464 dist: 432^29802 448^134589 464^6994
+[2026-12-17T11:47:54+0000]   Paley/SylEq trials=8351 best=320 dist: 320^8351
+[2026-12-17T11:47:54+0000]   Syl/PaleyEq trials=8594 best=320 dist: 320^8594
+[2026-12-17T11:47:54+0000]   GS32/GS32Eq trials=42742 best=480 dist: 368^10 384^45 400^311 416^5331 432^30774 448^6127 464^143 480^1
+[2026-12-17T11:47:54+0000]   Paley/GS32Eq trials=85920 best=480 dist: 416^885 432^45604 448^38257 464^1171 480^3
+[2026-12-17T11:47:54+0000]   GS32/PaleyEq trials=85197 best=480 dist: 416^872 432^45381 448^37726 464^1215 480^3
+[2026-12-17T11:47:54+0000]   Weave32/Weave32Eq trials=8608 best=256 dist: 256^8608
+[2026-12-17T11:47:54+0000]   Kron32/PaleyEq trials=8494 best=320 dist: 320^8494
+[2026-12-17T11:48:54+0000] doubling progress trials=479169 elapsed=480 rate=998/s best=480
+[2026-12-17T11:48:54+0000]   Paley/PaleyEq trials=195929 best=464 dist: 432^33988 448^153995 464^7946
+[2026-12-17T11:48:54+0000]   Paley/SylEq trials=9534 best=320 dist: 320^9534
+[2026-12-17T11:48:54+0000]   Syl/PaleyEq trials=9811 best=320 dist: 320^9811
+[2026-12-17T11:48:54+0000]   GS32/GS32Eq trials=48781 best=480 dist: 368^10 384^48 400^359 416^6099 432^35116 448^6981 464^167 480^1
+[2026-12-17T11:48:54+0000]   Paley/GS32Eq trials=98168 best=480 dist: 416^1018 432^52051 448^43768 464^1328 480^3
+[2026-12-17T11:48:54+0000]   GS32/PaleyEq trials=97481 best=480 dist: 416^1000 432^51845 448^43254 464^1379 480^3
+[2026-12-17T11:48:54+0000]   Weave32/Weave32Eq trials=9756 best=256 dist: 256^9756
+[2026-12-17T11:48:54+0000]   Kron32/PaleyEq trials=9709 best=320 dist: 320^9709
+[2026-12-17T11:49:54+0000] doubling progress trials=539541 elapsed=540 rate=999/s best=480
+[2026-12-17T11:49:54+0000]   Paley/PaleyEq trials=220669 best=464 dist: 432^38341 448^173424 464^8904
+[2026-12-17T11:49:54+0000]   Paley/SylEq trials=10798 best=320 dist: 320^10798
+[2026-12-17T11:49:54+0000]   Syl/PaleyEq trials=10980 best=320 dist: 320^10980
+[2026-12-17T11:49:54+0000]   GS32/GS32Eq trials=54959 best=480 dist: 368^12 384^58 400^407 416^6894 432^39573 448^7832 464^182 480^1
+[2026-12-17T11:49:54+0000]   Paley/GS32Eq trials=110394 best=480 dist: 416^1128 432^58652 448^49131 464^1480 480^3
+[2026-12-17T11:49:54+0000]   GS32/PaleyEq trials=109837 best=480 dist: 416^1109 432^58364 448^48808 464^1553 480^3
+[2026-12-17T11:49:54+0000]   Weave32/Weave32Eq trials=10973 best=256 dist: 256^10973
+[2026-12-17T11:49:54+0000]   Kron32/PaleyEq trials=10931 best=320 dist: 320^10931
+[2026-12-17T11:50:54+0000] doubling progress trials=600629 elapsed=600 rate=1001/s best=480
+[2026-12-17T11:50:54+0000]   Paley/PaleyEq trials=245764 best=464 dist: 432^42743 448^193156 464^9865
+[2026-12-17T11:50:54+0000]   Paley/SylEq trials=12042 best=320 dist: 320^12042
+[2026-12-17T11:50:54+0000]   Syl/PaleyEq trials=12184 best=320 dist: 320^12184
+[2026-12-17T11:50:54+0000]   GS32/GS32Eq trials=61203 best=480 dist: 368^12 384^68 400^443 416^7743 432^44024 448^8711 464^201 480^1
+[2026-12-17T11:50:54+0000]   Paley/GS32Eq trials=122812 best=480 dist: 416^1264 432^65149 448^54739 464^1657 480^3
+[2026-12-17T11:50:54+0000]   GS32/PaleyEq trials=122208 best=480 dist: 416^1263 432^64872 448^54350 464^1720 480^3
+[2026-12-17T11:50:54+0000]   Weave32/Weave32Eq trials=12286 best=256 dist: 256^12286
+[2026-12-17T11:50:54+0000]   Kron32/PaleyEq trials=12130 best=320 dist: 320^12130
+[2026-12-17T11:51:54+0000] doubling progress trials=662158 elapsed=660 rate=1003/s best=480
+[2026-12-17T11:51:54+0000]   Paley/PaleyEq trials=270619 best=464 dist: 432^47000 448^212747 464^10872
+[2026-12-17T11:51:54+0000]   Paley/SylEq trials=13358 best=320 dist: 320^13358
+[2026-12-17T11:51:54+0000]   Syl/PaleyEq trials=13424 best=320 dist: 320^13424
+[2026-12-17T11:51:54+0000]   GS32/GS32Eq trials=67491 best=480 dist: 368^13 384^78 400^490 416^8524 432^48578 448^9585 464^222 480^1
+[2026-12-17T11:51:54+0000]   Paley/GS32Eq trials=135390 best=480 dist: 416^1408 432^71669 448^60468 464^1842 480^3
+[2026-12-17T11:51:54+0000]   GS32/PaleyEq trials=134890 best=480 dist: 416^1412 432^71620 448^59981 464^1874 480^3
+[2026-12-17T11:51:54+0000]   Weave32/Weave32Eq trials=13581 best=256 dist: 256^13581
+[2026-12-17T11:51:54+0000]   Kron32/PaleyEq trials=13405 best=320 dist: 320^13405
+[2026-12-17T11:52:54+0000] doubling progress trials=721917 elapsed=720 rate=1003/s best=480
+[2026-12-17T11:52:54+0000]   Paley/PaleyEq trials=295138 best=464 dist: 432^51280 448^231991 464^11867
+[2026-12-17T11:52:54+0000]   Paley/SylEq trials=14580 best=320 dist: 320^14580
+[2026-12-17T11:52:54+0000]   Syl/PaleyEq trials=14658 best=320 dist: 320^14658
+[2026-12-17T11:52:54+0000]   GS32/GS32Eq trials=73682 best=480 dist: 368^13 384^82 400^529 416^9266 432^53101 448^10461 464^229 480^1
+[2026-12-17T11:52:54+0000]   Paley/GS32Eq trials=147518 best=480 dist: 416^1552 432^78015 448^65952 464^1996 480^3
+[2026-12-17T11:52:54+0000]   GS32/PaleyEq trials=146942 best=480 dist: 416^1524 432^77957 448^65431 464^2027 480^3
+[2026-12-17T11:52:54+0000]   Weave32/Weave32Eq trials=14796 best=256 dist: 256^14796
+[2026-12-17T11:52:54+0000]   Kron32/PaleyEq trials=14603 best=320 dist: 320^14603
+[2026-12-17T11:53:54+0000] doubling progress trials=781571 elapsed=780 rate=1002/s best=480
+[2026-12-17T11:53:54+0000]   Paley/PaleyEq trials=319793 best=464 dist: 432^55581 448^251352 464^12860
+[2026-12-17T11:53:54+0000]   Paley/SylEq trials=15766 best=320 dist: 320^15766
+[2026-12-17T11:53:54+0000]   Syl/PaleyEq trials=15798 best=320 dist: 320^15798
+[2026-12-17T11:53:54+0000]   GS32/GS32Eq trials=79701 best=480 dist: 368^15 384^88 400^583 416^10038 432^57432 448^11296 464^248 480^1
+[2026-12-17T11:53:54+0000]   Paley/GS32Eq trials=159538 best=480 dist: 416^1668 432^84348 448^71326 464^2191 480^5
+[2026-12-17T11:53:54+0000]   GS32/PaleyEq trials=159106 best=480 dist: 416^1643 432^84427 448^70826 464^2207 480^3
+[2026-12-17T11:53:54+0000]   Weave32/Weave32Eq trials=15979 best=256 dist: 256^15979
+[2026-12-17T11:53:54+0000]   Kron32/PaleyEq trials=15890 best=320 dist: 320^15890
+[2026-12-17T11:54:54+0000] doubling progress trials=841583 elapsed=840 rate=1002/s best=480
+[2026-12-17T11:54:54+0000]   Paley/PaleyEq trials=344326 best=464 dist: 432^59846 448^270679 464^13801
+[2026-12-17T11:54:54+0000]   Paley/SylEq trials=16954 best=320 dist: 320^16954
+[2026-12-17T11:54:54+0000]   Syl/PaleyEq trials=17038 best=320 dist: 320^17038
+[2026-12-17T11:54:54+0000]   GS32/GS32Eq trials=85846 best=480 dist: 368^19 384^99 400^620 416^10815 432^61887 448^12132 464^273 480^1
+[2026-12-17T11:54:54+0000]   Paley/GS32Eq trials=171774 best=480 dist: 416^1791 432^90921 448^76707 464^2348 480^7
+[2026-12-17T11:54:54+0000]   GS32/PaleyEq trials=171310 best=480 dist: 416^1772 432^90833 448^76311 464^2391 480^3
+[2026-12-17T11:54:54+0000]   Weave32/Weave32Eq trials=17169 best=256 dist: 256^17169
+[2026-12-17T11:54:54+0000]   Kron32/PaleyEq trials=17166 best=320 dist: 320^17166
+[2026-12-17T11:55:54+0000] doubling progress trials=901518 elapsed=900 rate=1002/s best=480
+[2026-12-17T11:55:54+0000]   Paley/PaleyEq trials=368690 best=464 dist: 432^64036 448^289896 464^14758
+[2026-12-17T11:55:54+0000]   Paley/SylEq trials=18224 best=320 dist: 320^18224
+[2026-12-17T11:55:54+0000]   Syl/PaleyEq trials=18246 best=320 dist: 320^18246
+[2026-12-17T11:55:54+0000]   GS32/GS32Eq trials=92058 best=480 dist: 368^19 384^107 400^669 416^11561 432^66409 448^12995 464^297 480^1
+[2026-12-17T11:55:54+0000]   Paley/GS32Eq trials=184150 best=480 dist: 416^1897 432^97427 448^82292 464^2527 480^7
+[2026-12-17T11:55:54+0000]   GS32/PaleyEq trials=183322 best=480 dist: 416^1880 432^97132 448^81723 464^2583 480^4
+[2026-12-17T11:55:54+0000]   Weave32/Weave32Eq trials=18420 best=256 dist: 256^18420
+[2026-12-17T11:55:54+0000]   Kron32/PaleyEq trials=18408 best=320 dist: 320^18408
+[2026-12-17T11:56:54+0000] doubling progress trials=962286 elapsed=960 rate=1002/s best=480
+[2026-12-17T11:56:54+0000]   Paley/PaleyEq trials=393459 best=464 dist: 432^68357 448^309320 464^15782
+[2026-12-17T11:56:54+0000]   Paley/SylEq trials=19497 best=320 dist: 320^19497
+[2026-12-17T11:56:54+0000]   Syl/PaleyEq trials=19490 best=320 dist: 320^19490
+[2026-12-17T11:56:54+0000]   GS32/GS32Eq trials=98222 best=480 dist: 368^19 384^113 400^722 416^12309 432^70897 448^13849 464^311 480^2
+[2026-12-17T11:56:54+0000]   Paley/GS32Eq trials=196513 best=480 dist: 416^2027 432^104037 448^87749 464^2692 480^8
+[2026-12-17T11:56:54+0000]   GS32/PaleyEq trials=195844 best=480 dist: 416^2029 432^103751 448^87311 464^2749 480^4
+[2026-12-17T11:56:54+0000]   Weave32/Weave32Eq trials=19666 best=256 dist: 256^19666
+[2026-12-17T11:56:54+0000]   Kron32/PaleyEq trials=19595 best=320 dist: 320^19595
+[2026-12-17T11:57:54+0000] doubling progress trials=1022513 elapsed=1020 rate=1002/s best=480
+[2026-12-17T11:57:54+0000]   Paley/PaleyEq trials=418026 best=464 dist: 432^72516 448^328714 464^16796
+[2026-12-17T11:57:54+0000]   Paley/SylEq trials=20739 best=320 dist: 320^20739
+[2026-12-17T11:57:54+0000]   Syl/PaleyEq trials=20707 best=320 dist: 320^20707
+[2026-12-17T11:57:54+0000]   GS32/GS32Eq trials=104257 best=480 dist: 368^19 384^121 400^760 416^13072 432^75219 448^14738 464^326 480^2
+[2026-12-17T11:57:54+0000]   Paley/GS32Eq trials=208819 best=480 dist: 416^2158 432^110558 448^93248 464^2847 480^8
+[2026-12-17T11:57:54+0000]   GS32/PaleyEq trials=208239 best=480 dist: 416^2152 432^110346 448^92810 464^2927 480^4
+[2026-12-17T11:57:54+0000]   Weave32/Weave32Eq trials=20859 best=256 dist: 256^20859
+[2026-12-17T11:57:54+0000]   Kron32/PaleyEq trials=20867 best=320 dist: 320^20867
+[2026-12-17T11:58:54+0000] doubling progress trials=1081344 elapsed=1080 rate=1001/s best=480
+[2026-12-17T11:58:54+0000]   Paley/PaleyEq trials=442037 best=464 dist: 432^76762 448^347550 464^17725
+[2026-12-17T11:58:54+0000]   Paley/SylEq trials=21883 best=320 dist: 320^21883
+[2026-12-17T11:58:54+0000]   Syl/PaleyEq trials=21909 best=320 dist: 320^21909
+[2026-12-17T11:58:54+0000]   GS32/GS32Eq trials=110262 best=480 dist: 368^19 384^124 400^796 416^13777 432^79628 448^15565 464^351 480^2
+[2026-12-17T11:58:54+0000]   Paley/GS32Eq trials=220843 best=480 dist: 416^2259 432^116906 448^98673 464^2997 480^8
+[2026-12-17T11:58:54+0000]   GS32/PaleyEq trials=220249 best=480 dist: 416^2262 432^116743 448^98149 464^3090 480^5
+[2026-12-17T11:58:54+0000]   Weave32/Weave32Eq trials=22049 best=256 dist: 256^22049
+[2026-12-17T11:58:54+0000]   Kron32/PaleyEq trials=22112 best=320 dist: 320^22112
+[2026-12-17T11:59:54+0000] doubling progress trials=1140892 elapsed=1140 rate=1001/s best=480
+[2026-12-17T11:59:54+0000]   Paley/PaleyEq trials=466060 best=464 dist: 432^80955 448^366452 464^18653
+[2026-12-17T11:59:54+0000]   Paley/SylEq trials=23120 best=320 dist: 320^23120
+[2026-12-17T11:59:54+0000]   Syl/PaleyEq trials=23138 best=320 dist: 320^23138
+[2026-12-17T11:59:54+0000]   GS32/GS32Eq trials=116489 best=480 dist: 368^21 384^128 400^841 416^14542 432^84141 448^16449 464^365 480^2
+[2026-12-17T11:59:54+0000]   Paley/GS32Eq trials=232879 best=480 dist: 416^2389 432^123250 448^104060 464^3171 480^9
+[2026-12-17T11:59:54+0000]   GS32/PaleyEq trials=232531 best=480 dist: 416^2374 432^123302 448^103579 464^3270 480^6
+[2026-12-17T11:59:54+0000]   Weave32/Weave32Eq trials=23282 best=256 dist: 256^23282
+[2026-12-17T11:59:54+0000]   Kron32/PaleyEq trials=23393 best=320 dist: 320^23393
+[2026-12-17T12:00:54+0000] doubling progress trials=1199701 elapsed=1200 rate=1000/s best=480
+[2026-12-17T12:00:54+0000]   Paley/PaleyEq trials=490165 best=464 dist: 432^85076 448^385450 464^19639
+[2026-12-17T12:00:54+0000]   Paley/SylEq trials=24316 best=320 dist: 320^24316
+[2026-12-17T12:00:54+0000]   Syl/PaleyEq trials=24324 best=320 dist: 320^24324
+[2026-12-17T12:00:54+0000]   GS32/GS32Eq trials=122529 best=480 dist: 368^21 384^135 400^888 416^15248 432^88512 448^17338 464^385 480^2
+[2026-12-17T12:00:54+0000]   Paley/GS32Eq trials=244910 best=480 dist: 416^2512 432^129563 448^109497 464^3329 480^9
+[2026-12-17T12:00:54+0000]   GS32/PaleyEq trials=244389 best=480 dist: 416^2491 432^129644 448^108806 464^3441 480^7
+[2026-12-17T12:00:54+0000]   Weave32/Weave32Eq trials=24487 best=256 dist: 256^24487
+[2026-12-17T12:00:54+0000]   Kron32/PaleyEq trials=24581 best=320 dist: 320^24581
+[2026-12-17T12:01:54+0000] doubling progress trials=1256764 elapsed=1260 rate=997/s best=480
+[2026-12-17T12:01:54+0000]   Paley/PaleyEq trials=513640 best=464 dist: 432^89124 448^403882 464^20634
+[2026-12-17T12:01:54+0000]   Paley/SylEq trials=25415 best=320 dist: 320^25415
+[2026-12-17T12:01:54+0000]   Syl/PaleyEq trials=25501 best=320 dist: 320^25501
+[2026-12-17T12:01:54+0000]   GS32/GS32Eq trials=128303 best=480 dist: 368^22 384^143 400^936 416^15947 432^92686 448^18159 464^408 480^2
+[2026-12-17T12:01:54+0000]   Paley/GS32Eq trials=256457 best=480 dist: 416^2641 432^135696 448^114610 464^3501 480^9
+[2026-12-17T12:01:54+0000]   GS32/PaleyEq trials=256095 best=480 dist: 416^2600 432^135876 448^113995 464^3616 480^8
+[2026-12-17T12:01:54+0000]   Weave32/Weave32Eq trials=25615 best=256 dist: 256^25615
+[2026-12-17T12:01:54+0000]   Kron32/PaleyEq trials=25738 best=320 dist: 320^25738
+[2026-12-17T12:02:54+0000] doubling progress trials=1313699 elapsed=1320 rate=995/s best=480
+[2026-12-17T12:02:54+0000]   Paley/PaleyEq trials=536775 best=464 dist: 432^93174 448^422096 464^21505
+[2026-12-17T12:02:54+0000]   Paley/SylEq trials=26589 best=320 dist: 320^26589
+[2026-12-17T12:02:54+0000]   Syl/PaleyEq trials=26715 best=320 dist: 320^26715
+[2026-12-17T12:02:54+0000]   GS32/GS32Eq trials=134145 best=480 dist: 368^25 384^149 400^966 416^16665 432^96930 448^18981 464^427 480^2
+[2026-12-17T12:02:54+0000]   Paley/GS32Eq trials=268037 best=480 dist: 416^2746 432^141814 448^119810 464^3657 480^10
+[2026-12-17T12:02:54+0000]   GS32/PaleyEq trials=267713 best=480 dist: 416^2711 432^142045 448^119174 464^3774 480^9
+[2026-12-17T12:02:54+0000]   Weave32/Weave32Eq trials=26787 best=256 dist: 256^26787
+[2026-12-17T12:02:54+0000]   Kron32/PaleyEq trials=26938 best=320 dist: 320^26938
+[2026-12-17T12:03:54+0000] doubling progress trials=1370556 elapsed=1380 rate=993/s best=480
+[2026-12-17T12:03:54+0000]   Paley/PaleyEq trials=559962 best=464 dist: 432^97253 448^440251 464^22458
+[2026-12-17T12:03:54+0000]   Paley/SylEq trials=27795 best=320 dist: 320^27795
+[2026-12-17T12:03:54+0000]   Syl/PaleyEq trials=27911 best=320 dist: 320^27911
+[2026-12-17T12:03:54+0000]   GS32/GS32Eq trials=139913 best=480 dist: 368^25 384^156 400^1022 416^17365 432^101094 448^19799 464^450 480^2
+[2026-12-17T12:03:54+0000]   Paley/GS32Eq trials=279697 best=480 dist: 416^2858 432^147984 448^125029 464^3815 480^11
+[2026-12-17T12:03:54+0000]   GS32/PaleyEq trials=279319 best=480 dist: 416^2817 432^148175 448^124370 464^3948 480^9
+[2026-12-17T12:03:54+0000]   Weave32/Weave32Eq trials=27890 best=256 dist: 256^27890
+[2026-12-17T12:03:54+0000]   Kron32/PaleyEq trials=28069 best=320 dist: 320^28069
+[2026-12-17T12:04:54+0000] doubling progress trials=1426880 elapsed=1440 rate=991/s best=480
+[2026-12-17T12:04:54+0000]   Paley/PaleyEq trials=583079 best=464 dist: 432^101137 448^458574 464^23368
+[2026-12-17T12:04:54+0000]   Paley/SylEq trials=28921 best=320 dist: 320^28921
+[2026-12-17T12:04:54+0000]   Syl/PaleyEq trials=29041 best=320 dist: 320^29041
+[2026-12-17T12:04:54+0000]   GS32/GS32Eq trials=145766 best=480 dist: 368^27 384^162 400^1074 416^18094 432^105315 448^20621 464^471 480^2
+[2026-12-17T12:04:54+0000]   Paley/GS32Eq trials=291198 best=480 dist: 416^2965 432^154117 448^130121 464^3982 480^13
+[2026-12-17T12:04:54+0000]   GS32/PaleyEq trials=290646 best=480 dist: 416^2914 432^154127 448^129475 464^4120 480^10
+[2026-12-17T12:04:54+0000]   Weave32/Weave32Eq trials=29023 best=256 dist: 256^29023
+[2026-12-17T12:04:54+0000]   Kron32/PaleyEq trials=29206 best=320 dist: 320^29206
+[2026-12-17T12:05:54+0000] doubling progress trials=1486013 elapsed=1500 rate=991/s best=480
+[2026-12-17T12:05:54+0000]   Paley/PaleyEq trials=607010 best=464 dist: 432^105150 448^477551 464^24309
+[2026-12-17T12:05:54+0000]   Paley/SylEq trials=30072 best=320 dist: 320^30072
+[2026-12-17T12:05:54+0000]   Syl/PaleyEq trials=30251 best=320 dist: 320^30251
+[2026-12-17T12:05:54+0000]   GS32/GS32Eq trials=151803 best=480 dist: 368^29 384^175 400^1118 416^18866 432^109676 448^21446 464^491 480^2
+[2026-12-17T12:05:54+0000]   Paley/GS32Eq trials=303450 best=480 dist: 416^3085 432^160618 448^135593 464^4141 480^13
+[2026-12-17T12:05:54+0000]   GS32/PaleyEq trials=302799 best=480 dist: 416^3020 432^160596 448^134906 464^4267 480^10
+[2026-12-17T12:05:54+0000]   Weave32/Weave32Eq trials=30224 best=256 dist: 256^30224
+[2026-12-17T12:05:54+0000]   Kron32/PaleyEq trials=30404 best=320 dist: 320^30404
+[2026-12-17T12:06:54+0000] doubling progress trials=1543061 elapsed=1560 rate=989/s best=480
+[2026-12-17T12:06:54+0000]   Paley/PaleyEq trials=630339 best=464 dist: 432^109227 448^495878 464^25234
+[2026-12-17T12:06:54+0000]   Paley/SylEq trials=31216 best=320 dist: 320^31216
+[2026-12-17T12:06:54+0000]   Syl/PaleyEq trials=31429 best=320 dist: 320^31429
+[2026-12-17T12:06:54+0000]   GS32/GS32Eq trials=157578 best=480 dist: 368^30 384^176 400^1151 416^19596 432^113791 448^22326 464^506 480^2
+[2026-12-17T12:06:54+0000]   Paley/GS32Eq trials=315202 best=480 dist: 416^3205 432^166820 448^140862 464^4302 480^13
+[2026-12-17T12:06:54+0000]   GS32/PaleyEq trials=314321 best=480 dist: 416^3143 432^166590 448^140164 464^4413 480^11
+[2026-12-17T12:06:54+0000]   Weave32/Weave32Eq trials=31362 best=256 dist: 256^31362
+[2026-12-17T12:06:54+0000]   Kron32/PaleyEq trials=31614 best=320 dist: 320^31614
+[2026-12-17T12:07:54+0000] doubling progress trials=1600565 elapsed=1620 rate=988/s best=480
+[2026-12-17T12:07:54+0000]   Paley/PaleyEq trials=654024 best=464 dist: 432^113307 448^514566 464^26151
+[2026-12-17T12:07:54+0000]   Paley/SylEq trials=32365 best=320 dist: 320^32365
+[2026-12-17T12:07:54+0000]   Syl/PaleyEq trials=32644 best=320 dist: 320^32644
+[2026-12-17T12:07:54+0000]   GS32/GS32Eq trials=163538 best=480 dist: 368^31 384^182 400^1187 416^20322 432^118143 448^23152 464^519 480^2
+[2026-12-17T12:07:54+0000]   Paley/GS32Eq trials=326790 best=480 dist: 416^3312 432^172944 448^146037 464^4482 480^15
+[2026-12-17T12:07:54+0000]   GS32/PaleyEq trials=325955 best=480 dist: 416^3259 432^172702 448^145395 464^4588 480^11
+[2026-12-17T12:07:54+0000]   Weave32/Weave32Eq trials=32510 best=256 dist: 256^32510
+[2026-12-17T12:07:54+0000]   Kron32/PaleyEq trials=32739 best=320 dist: 320^32739
+[2026-12-17T12:08:54+0000] doubling progress trials=1658035 elapsed=1680 rate=987/s best=480
+[2026-12-17T12:08:54+0000]   Paley/PaleyEq trials=677504 best=464 dist: 432^117420 448^533032 464^27052
+[2026-12-17T12:08:54+0000]   Paley/SylEq trials=33521 best=320 dist: 320^33521
+[2026-12-17T12:08:54+0000]   Syl/PaleyEq trials=33861 best=320 dist: 320^33861
+[2026-12-17T12:08:54+0000]   GS32/GS32Eq trials=169386 best=480 dist: 368^32 384^186 400^1226 416^21085 432^122343 448^23972 464^540 480^2
+[2026-12-17T12:08:54+0000]   Paley/GS32Eq trials=338508 best=480 dist: 416^3433 432^179175 448^151245 464^4640 480^15
+[2026-12-17T12:08:54+0000]   GS32/PaleyEq trials=337681 best=480 dist: 416^3375 432^178818 448^150716 464^4760 480^12
+[2026-12-17T12:08:54+0000]   Weave32/Weave32Eq trials=33650 best=256 dist: 256^33650
+[2026-12-17T12:08:54+0000]   Kron32/PaleyEq trials=33924 best=320 dist: 320^33924
+[2026-12-17T12:09:54+0000] doubling progress trials=1710708 elapsed=1740 rate=983/s best=480
+[2026-12-17T12:09:54+0000]   Paley/PaleyEq trials=699031 best=464 dist: 432^121185 448^549922 464^27924
+[2026-12-17T12:09:54+0000]   Paley/SylEq trials=34605 best=320 dist: 320^34605
+[2026-12-17T12:09:54+0000]   Syl/PaleyEq trials=34916 best=320 dist: 320^34916
+[2026-12-17T12:09:54+0000]   GS32/GS32Eq trials=174744 best=480 dist: 368^32 384^192 400^1264 416^21729 432^126215 448^24749 464^561 480^2
+[2026-12-17T12:09:54+0000]   Paley/GS32Eq trials=349393 best=480 dist: 416^3553 432^184894 448^156141 464^4790 480^15
+[2026-12-17T12:09:54+0000]   GS32/PaleyEq trials=348287 best=480 dist: 416^3470 432^184333 448^155553 464^4919 480^12
+[2026-12-17T12:09:54+0000]   Weave32/Weave32Eq trials=34720 best=256 dist: 256^34720
+[2026-12-17T12:09:54+0000]   Kron32/PaleyEq trials=35012 best=320 dist: 320^35012
+----- stream C (search65_streamC.log) -----
+[2026-12-17T11:40:54+0000] === GS MITM group=Z4xZ4 secs=900 seed=33001 reps=9 building sampler ===
+[2026-12-17T11:40:55+0000] GS MITM Z4xZ4 sampler built: PAF vecs=1032 vector quads=93337 seq quads=4.392652e+12 build=1.4s
+[2026-12-17T11:40:55+0000] GS MITM Z4xZ4 trial=1 new best nu=432 triple=1,6,54 spectrum={0^15,8^44,16^5} seq=++-++-++--+-++-+/-+-+-++++--+-+++/-++++++--+--+++-/-++++++++---++-- elapsed=0.0
+[2026-12-17T11:40:55+0000] GS MITM Z4xZ4 trial=8 new best nu=448 triple=5,23,42 spectrum={0^12,8^48,16^4} seq=-+++++---+++++++/+-+-+++------+++/-+--+++-+-+++---/-++--++-++--+-+- elapsed=0.0
+[2026-12-17T11:40:56+0000] GS MITM Z4xZ4 trial=646 new best nu=480 triple=0,3,8 spectrum={0^6,8^56,16^2} seq=+--++----++-+---/+-++-+-+---+----/+------+---+-+++/--+++--+++++-+-+ elapsed=0.6
+[2026-12-17T11:40:56+0000] SAVED best65_gs_mitm_Z4xZ4_480.txt (GS MITM Z4xZ4 seq=+--++----++-+---/+-++-+-+---+----/+------+---+-+++/--+++--+++++-+-+)
+[2026-12-17T11:41:55+0000] GS MITM Z4xZ4 progress trials=54288 elapsed=60 rate=905/s best=480 dist: 224^2 256^18 288^8 304^15 320^7 352^35 368^102 384^709 400^2485 416^23387 432^24510 448^2949 480^61
+[2026-12-17T11:42:55+0000] GS MITM Z4xZ4 progress trials=108400 elapsed=120 rate=903/s best=480 dist: 224^4 256^38 288^14 304^24 320^11 352^65 368^209 384^1458 400^4923 416^46675 432^48923 448^5936 480^120
+[2026-12-17T11:43:55+0000] GS MITM Z4xZ4 progress trials=160371 elapsed=180 rate=891/s best=480 dist: 224^5 256^54 288^21 304^31 320^13 352^98 368^313 384^2171 400^7409 416^68891 432^72491 448^8706 480^168
+[2026-12-17T11:44:55+0000] GS MITM Z4xZ4 progress trials=214796 elapsed=240 rate=895/s best=480 dist: 224^6 256^74 288^26 304^35 320^20 352^134 368^410 384^2932 400^9859 416^92333 432^97061 448^11689 480^217
+[2026-12-17T11:45:55+0000] GS MITM Z4xZ4 progress trials=271293 elapsed=300 rate=904/s best=480 dist: 224^7 256^92 288^32 304^41 320^25 352^163 368^495 384^3674 400^12419 416^116582 432^122779 448^14719 480^265
+[2026-12-17T11:46:55+0000] GS MITM Z4xZ4 progress trials=326092 elapsed=360 rate=906/s best=480 dist: 224^9 256^120 288^38 304^51 320^39 352^208 368^581 384^4432 400^14869 416^140083 432^147751 448^17584 480^327
+[2026-12-17T11:47:55+0000] GS MITM Z4xZ4 progress trials=380225 elapsed=420 rate=905/s best=480 dist: 224^12 256^139 288^46 304^53 320^45 352^236 368^671 384^5178 400^17433 416^163210 432^172357 448^20465 480^380
+[2026-12-17T11:48:55+0000] GS MITM Z4xZ4 progress trials=434725 elapsed=480 rate=906/s best=480 dist: 192^1 224^12 256^160 288^57 304^63 320^49 352^277 368^771 384^5937 400^19894 416^186467 432^197191 448^23405 480^441
+[2026-12-17T11:49:55+0000] GS MITM Z4xZ4 progress trials=491435 elapsed=540 rate=910/s best=480 dist: 192^1 224^12 256^174 288^70 304^74 320^58 352^316 368^870 384^6722 400^22460 416^210761 432^222950 448^26456 480^511
+[2026-12-17T11:50:55+0000] GS MITM Z4xZ4 progress trials=545218 elapsed=600 rate=909/s best=480 dist: 192^1 224^15 256^189 288^79 304^88 320^66 352^355 368^970 384^7477 400^24984 416^233630 432^247387 448^29420 480^557
+[2026-12-17T11:51:55+0000] GS MITM Z4xZ4 progress trials=600332 elapsed=660 rate=910/s best=480 dist: 192^1 224^15 256^207 288^90 304^94 320^72 352^404 368^1059 384^8190 400^27460 416^257380 432^272330 448^32418 480^612
+[2026-12-17T11:52:55+0000] GS MITM Z4xZ4 progress trials=653684 elapsed=720 rate=908/s best=480 dist: 192^1 224^16 256^229 288^98 304^100 320^78 352^447 368^1157 384^8890 400^29952 416^280085 432^296686 448^35288 480^657
+[2026-12-17T11:53:55+0000] GS MITM Z4xZ4 progress trials=709428 elapsed=780 rate=910/s best=480 dist: 192^1 224^17 256^251 288^107 304^110 320^88 352^486 368^1265 384^9683 400^32533 416^303892 432^321890 448^38387 480^718
+[2026-12-17T11:54:55+0000] GS MITM Z4xZ4 progress trials=766187 elapsed=840 rate=912/s best=480 dist: 192^1 224^18 256^281 288^116 304^117 320^94 352^531 368^1374 384^10449 400^35201 416^328160 432^347667 448^41392 480^786
+[2026-12-17T11:55:55+0000] GS MITM Z4xZ4 DONE trials=821538 elapsed=900.0 rate=913/s best=480 bestseq=+--++----++-+---/+-++-+-+---+----/+------+---+-+++/--+++--+++++-+-+
+[2026-12-17T11:55:55+0000] GS MITM Z4xZ4 nu dist: 192^1 224^18 256^305 288^127 304^127 320^99 352^562 368^1478 384^11247 400^37771 416^351876 432^372740 448^44325 480^862
+[2026-12-17T11:55:55+0000] GS MITM Z4xZ4 GS^T (every 100th) nu dist: 256^2 288^1 304^2 320^3 352^8 368^14 384^113 400^376 416^3471 432^3770 448^446 480^9
+[2026-12-17T11:56:03+0000] GS MITM Z4xZ4 best-seq transforms (translations4096+signs+perms+reversals, x2 transpose) best=480 dist: 432^4096 480^4210
+[2026-12-17T11:56:03+0000] === GS MITM group=Z8xZ2 secs=600 seed=33002 reps=9 building sampler ===
+[2026-12-17T11:56:05+0000] GS MITM Z8xZ2 sampler built: PAF vecs=1073 vector quads=101287 seq quads=2.355697e+12 build=1.4s
+[2026-12-17T11:56:05+0000] GS MITM Z8xZ2 trial=1 new best nu=416 triple=0,23,48 spectrum={0^18,8^40,16^6} seq=+-+-+++--++--+--/+---+--+--+-----/++++--+---+++---/+-++-++---+-++-- elapsed=0.0
+[2026-12-17T11:56:05+0000] GS MITM Z8xZ2 trial=4 new best nu=432 triple=18,50,60 spectrum={0^15,8^44,16^5} seq=-++++++--+-----+/+++-+----++-++--/+++--+---+-++--+/+-----+-+----+-- elapsed=0.0
+[2026-12-17T11:56:05+0000] GS MITM Z8xZ2 trial=19 new best nu=448 triple=0,12,20 spectrum={0^12,8^48,16^4} seq=-++-++-------+-+/+--+--++----+-+-/++-+---++++-++-+/-++-----++--+-+- elapsed=0.0
+[2026-12-17T11:57:05+0000] GS MITM Z8xZ2 progress trials=56160 elapsed=60 rate=936/s best=448 dist: 192^1 256^14 288^12 304^24 320^11 352^30 368^53 384^441 400^927 416^18867 432^33473 448^2307
+[2026-12-17T11:58:05+0000] GS MITM Z8xZ2 progress trials=110786 elapsed=120 rate=923/s best=448 dist: 192^1 256^37 288^32 304^54 320^13 352^63 368^122 384^810 400^1828 416^37154 432^66195 448^4477
+[2026-12-17T11:59:05+0000] GS MITM Z8xZ2 progress trials=165556 elapsed=180 rate=920/s best=448 dist: 192^1 256^65 288^41 304^72 320^16 352^99 368^187 384^1237 400^2707 416^55400 432^99109 448^6622
+[2026-12-17T12:00:05+0000] GS MITM Z8xZ2 progress trials=220328 elapsed=240 rate=918/s best=448 dist: 192^2 256^81 288^58 304^105 320^22 352^138 368^248 384^1631 400^3590 416^73712 432^132014 448^8727
+[2026-12-17T12:01:05+0000] GS MITM Z8xZ2 progress trials=273223 elapsed=300 rate=911/s best=448 dist: 192^3 256^104 288^75 304^129 320^29 352^174 368^294 384^2057 400^4464 416^91242 432^163754 448^10898
+[2026-12-17T12:02:05+0000] GS MITM Z8xZ2 progress trials=324981 elapsed=360 rate=903/s best=448 dist: 192^3 256^126 288^87 304^161 320^34 352^202 368^353 384^2422 400^5293 416^108446 432^194948 448^12906
+[2026-12-17T12:03:05+0000] GS MITM Z8xZ2 progress trials=376877 elapsed=420 rate=897/s best=448 dist: 192^3 256^153 288^102 304^189 320^47 352^238 368^404 384^2812 400^6119 416^125817 432^225988 448^15005
+[2026-12-17T12:04:05+0000] GS MITM Z8xZ2 progress trials=429313 elapsed=480 rate=894/s best=448 dist: 192^3 256^184 288^107 304^214 320^56 352^286 368^467 384^3246 400^7040 416^143179 432^257316 448^17215
+[2026-12-17T12:05:05+0000] GS MITM Z8xZ2 progress trials=483063 elapsed=540 rate=895/s best=448 dist: 192^3 224^1 256^199 288^120 304^244 320^63 352^314 368^531 384^3642 400^7890 416^161235 432^289440 448^19381
+[2026-12-17T12:06:05+0000] GS MITM Z8xZ2 DONE trials=534762 elapsed=600.0 rate=891/s best=448 bestseq=-++-++-------+-+/+--+--++----+-+-/++-+---++++-++-+/-++-----++--+-+-
+[2026-12-17T12:06:05+0000] GS MITM Z8xZ2 nu dist: 192^3 224^1 256^232 288^135 304^269 320^68 352^356 368^584 384^4060 400^8749 416^178616 432^320324 448^21365
+[2026-12-17T12:06:05+0000] GS MITM Z8xZ2 GS^T (every 100th) nu dist: 256^3 288^1 304^3 320^2 352^2 368^5 384^42 400^85 416^1800 432^3200 448^204
+[2026-12-17T12:06:15+0000] GS MITM Z8xZ2 best-seq transforms (translations4096+signs+perms+reversals, x2 transpose) best=448 dist: 416^1052 432^3101 448^4153
+[2026-12-17T12:06:15+0000] === GS MITM group=Z4xZ2xZ2 secs=600 seed=33003 reps=11 building sampler ===
+[2026-12-17T12:06:18+0000] GS MITM Z4xZ2xZ2 sampler built: PAF vecs=1264 vector quads=67267 seq quads=1.734438e+12 build=3.0s
+[2026-12-17T12:06:18+0000] GS MITM Z4xZ2xZ2 trial=1 new best nu=416 triple=0,16,40 spectrum={0^18,8^40,16^6} seq=++-++----+-----+/+--+----+-+-++--/+--+--++----+-+-/+------+-+++---+ elapsed=0.0
+[2026-12-17T12:06:18+0000] GS MITM Z4xZ2xZ2 trial=3 new best nu=432 triple=0,17,45 spectrum={0^15,8^44,16^5} seq=++--+-++++-+-++-/--+--++-----++-+/-++-+++-+++--+-+/--+-----+-+-+++- elapsed=0.0
+[2026-12-17T12:06:18+0000] GS MITM Z4xZ2xZ2 trial=39 new best nu=448 triple=16,18,37 spectrum={0^12,8^48,16^4} seq=+-+++-++++-+--+-/-----+-+++--+--+/++++++---++--+-+/-+-+--+++--+---- elapsed=0.1
+[2026-12-17T12:07:18+0000] GS MITM Z4xZ2xZ2 progress trials=51048 elapsed=60 rate=851/s best=448 dist: 128^5 192^4 224^8 256^184 288^21 320^139 336^19 352^1379 368^404 384^3578 400^9391 416^29308 432^5211 448^1397
+[2026-12-17T12:08:18+0000] GS MITM Z4xZ2xZ2 progress trials=103470 elapsed=120 rate=862/s best=448 dist: 128^11 192^5 224^19 256^381 288^42 320^266 336^37 352^2881 368^828 384^7434 400^18886 416^59347 432^10508 448^2825
+[2026-12-17T12:09:18+0000] GS MITM Z4xZ2xZ2 progress trials=156159 elapsed=180 rate=868/s best=448 dist: 128^17 192^5 224^27 256^567 288^60 320^400 336^52 352^4344 368^1296 384^11224 400^28425 416^89515 432^15976 448^4251
+[2026-12-17T12:10:18+0000] GS MITM Z4xZ2xZ2 progress trials=207031 elapsed=240 rate=863/s best=448 dist: 128^20 192^7 224^39 256^736 288^79 320^528 336^75 352^5673 368^1714 384^14894 400^37979 416^118425 432^21256 448^5606
+----- stream D (search65_streamD.log) -----
+[2026-12-17T11:40:54+0000] === base sequences BS(12,4) -> T-seq -> GS Z16 secs=600 seed=34001 ===
+[2026-12-17T11:40:54+0000] BS(12,4) sol=1 new best nu=416 spectrum={0^18,8^40,16^6} seqs=-++--+----+-/+-+++----++-/-+-+/---- elapsed=0.1
+[2026-12-17T11:40:54+0000] BS(12,4) sol=2 new best nu=432 spectrum={0^15,8^44,16^5} seqs=++--+-++-+++/+++-+---++--/+-+-/++++ elapsed=0.3
+[2026-12-17T11:40:55+0000] BS(12,4) sol=16 new best nu=448 spectrum={0^12,8^48,16^4} seqs=---+-+++--++/---+--+-++--/-+-+/---- elapsed=1.7
+[2026-12-17T11:50:54+0000] BS(12,4) DONE sols=5391 restarts=12388 steps=1450145938 elapsed=600.1 rate=9.0/s best=448 bestseqs=---+-+++--++/---+--+-++--/-+-+/----
+[2026-12-17T11:50:54+0000] BS(12,4) nu dist: 416^687 432^4317 448^387
+[2026-12-17T11:50:54+0000] BS(12,4) GS^T (every 10th) nu dist: 416^67 432^472
+[2026-12-17T11:50:54+0000] === base sequences BS(10,6) -> T-seq -> GS Z16 secs=600 seed=34002 ===
+[2026-12-17T12:00:54+0000] BS(10,6) DONE sols=0 restarts=7404 steps=1480800000 elapsed=600.1 rate=0.0/s best=-1 bestseqs=
+[2026-12-17T12:00:54+0000] BS(10,6) nu dist: 
+[2026-12-17T12:00:54+0000] BS(10,6) GS^T (every 10th) nu dist: 
+[2026-12-17T12:00:54+0000] === symmetric SA group=Z4xZ4 secs=600 seed=34003 orbits=10 ===
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=1 Williamson new best nu=416 seq=-+-+-++-++++--++/+++++--++-+-++--/++-+++-+--+-++-+/+----+--++-+---+ elapsed=0.0
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=1 Williamson^T new best nu=416 seq=-+-+-++-++++--++/+++++--++-+-++--/++-+++-+--+-++-+/+----+--++-+---+ elapsed=0.0
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=1 GSsym new best nu=416 seq=-+-+-++-++++--++/+++++--++-+-++--/++-+++-+--+-++-+/+----+--++-+---+ elapsed=0.0
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=1 GSsym^T new best nu=416 seq=-+-+-++-++++--++/+++++--++-+-++--/++-+++-+--+-++-+/+----+--++-+---+ elapsed=0.0
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=18 Williamson new best nu=432 seq=------+++-+--++-/-+++-+----+----+/++-+-+--+------+/--+--+++++-+-+++ elapsed=0.2
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=18 Williamson^T new best nu=432 seq=------+++-+--++-/-+++-+----+----+/++-+-+--+------+/--+--+++++-+-+++ elapsed=0.2
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=18 GSsym new best nu=432 seq=------+++-+--++-/-+++-+----+----+/++-+-+--+------+/--+--+++++-+-+++ elapsed=0.2
+[2026-12-17T12:00:54+0000] symSA Z4xZ4 sol=18 GSsym^T new best nu=432 seq=------+++-+--++-/-+++-+----+----+/++-+-+--+------+/--+--+++++-+-+++ elapsed=0.2
+=== merged done 2026-12-17T12:11:05+00:00 ===

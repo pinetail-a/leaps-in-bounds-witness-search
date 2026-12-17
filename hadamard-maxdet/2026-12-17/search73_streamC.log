@@ -1,0 +1,179 @@
+[2026-12-17T12:35:57+0000] === base sequences BS(9,9) -> T-seq -> GS Z18 secs=700 seed=73221 ===
+[2026-12-17T12:35:57+0000] base_seq9 sol=1 GS new best nu=504 triple=0,3,66 spectrum={0^17,8^48,16^6,24^1} seq=+--++----+-+--++++/+--++-----+-++----/++++-++----+-+-+--/++++-++--++-+-+-++ elapsed=0.0
+[2026-12-17T12:35:57+0000] base_seq9 sol=2 GS new best nu=520 triple=0,17,38 spectrum={0^15,8^49,16^8} seq=+++-+++-+--+----++/+++-+++-+++-++++--/-+++-+--+--+-++++-/-+++-+--+++-+----+ elapsed=0.0
+[2026-12-17T12:35:57+0000] base_seq9 sol=55 GS new best nu=536 triple=7,50,66 spectrum={0^12,8^53,16^7} seq=++---++-+---+-+-++/++---++-++++-+-+--/++-++-+++-+-----++/++-++-++++-+++++-- elapsed=0.2
+[2026-12-17T12:35:57+0000] base_seq9 sol=112 GS new best nu=552 triple=55,61,67 spectrum={0^9,8^57,16^6} seq=++-+++++-+-++---++/++-+++++--+--+++--/+-+-+--+++-++-----/+-+-+--++-+--+++++ elapsed=0.4
+[2026-12-17T12:35:57+0000] SAVED best73_base_seq9_GS_552.txt (base_seq9 GS seq=++-+++++-+-++---++/++-+++++--+--+++--/+-+-+--+++-++-----/+-+-+--++-+--+++++)
+[2026-12-17T12:36:01+0000] base_seq9 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:36:01+0000] base_seq9 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:36:57+0000] BS(9,9) progress sols=16723 restarts=16723 elapsed=60 best=552 distGS: 504^3832 520^12462 536^274 552^155
+[2026-12-17T12:37:57+0000] BS(9,9) progress sols=33305 restarts=33305 elapsed=120 best=552 distGS: 504^7681 520^24782 536^543 552^299
+[2026-12-17T12:38:57+0000] BS(9,9) progress sols=48981 restarts=48981 elapsed=180 best=552 distGS: 504^11330 520^36410 536^799 552^442
+[2026-12-17T12:39:57+0000] BS(9,9) progress sols=65999 restarts=65999 elapsed=240 best=552 distGS: 504^15380 520^48972 536^1057 552^590
+[2026-12-17T12:40:57+0000] BS(9,9) progress sols=83146 restarts=83146 elapsed=300 best=552 distGS: 504^19359 520^61688 536^1323 552^776
+[2026-12-17T12:41:57+0000] BS(9,9) progress sols=100170 restarts=100170 elapsed=360 best=552 distGS: 504^23239 520^74372 536^1599 552^960
+[2026-12-17T12:42:57+0000] BS(9,9) progress sols=117197 restarts=117197 elapsed=420 best=552 distGS: 504^27208 520^86953 536^1911 552^1125
+[2026-12-17T12:43:57+0000] BS(9,9) progress sols=134321 restarts=134321 elapsed=480 best=552 distGS: 504^31182 520^99661 536^2177 552^1301
+[2026-12-17T12:44:57+0000] BS(9,9) progress sols=151596 restarts=151596 elapsed=540 best=552 distGS: 504^35201 520^112453 536^2471 552^1471
+[2026-12-17T12:45:57+0000] BS(9,9) progress sols=168120 restarts=168120 elapsed=600 best=552 distGS: 504^39008 520^124766 536^2712 552^1634
+[2026-12-17T12:46:57+0000] BS(9,9) progress sols=185292 restarts=185292 elapsed=660 best=552 distGS: 504^42984 520^137530 536^2994 552^1784
+[2026-12-17T12:47:37+0000] BS(9,9) restarts=196538 steps=236670723
+[2026-12-17T12:47:37+0000] base_seq9 DONE sols=196538 elapsed=700.1 rate=280.7/s globalBest=552
+[2026-12-17T12:47:37+0000] base_seq9 GS best=552 dist: 504^45615 520^145859 536^3175 552^1889
+[2026-12-17T12:47:37+0000] base_seq9 GS^T best=552 dist: 488^12 504^2351 520^7218 536^196 552^49
+[2026-12-17T12:47:37+0000] base_seq9 array WTquat hadamard 0/200
+[2026-12-17T12:47:37+0000] base_seq9 array Williamson hadamard 0/200
+[2026-12-17T12:47:37+0000] === base sequences BS(10,8) -> T-seq -> GS Z18 secs=600 seed=73222 ===
+[2026-12-17T12:47:37+0000] base_seq10 sol=1 GS new best nu=520 triple=6,16,23 spectrum={0^15,8^49,16^8} seq=++-+++---+++-++-++/++-+++---+--+--+--/++-+-++++-+++-+---/++-+-++++----+-+++ elapsed=0.0
+[2026-12-17T12:47:40+0000] base_seq10 sol=137 GS new best nu=536 triple=22,40,54 spectrum={0^12,8^53,16^7} seq=+-+++-++-++++--+++/+-+++-++-+---++---/-+--++++-++++-+---/-+--++++-+---+-+++ elapsed=2.7
+[2026-12-17T12:47:43+0000] base_seq10 sol=278 GS new best nu=552 triple=55,61,67 spectrum={0^9,8^57,16^6} seq=-+-++-++---+++-+++/-+-++-++--+---+---/-+-+----+++--+++++/-+-+----++-++----- elapsed=5.6
+[2026-12-17T12:47:43+0000] SAVED best73_base_seq10_GS_552.txt (base_seq10 GS seq=-+-++-++---+++-+++/-+-++-++--+---+---/-+-+----+++--+++++/-+-+----++-++-----)
+[2026-12-17T12:48:01+0000] base_seq10 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:48:01+0000] base_seq10 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:48:37+0000] BS(10,8) progress sols=2670 restarts=3037 elapsed=60 best=552 distGS: 504^652 520^1965 536^41 552^12
+[2026-12-17T12:49:37+0000] BS(10,8) progress sols=5009 restarts=5734 elapsed=120 best=552 distGS: 504^1305 520^3603 536^73 552^28
+[2026-12-17T12:50:37+0000] BS(10,8) progress sols=7415 restarts=8494 elapsed=180 best=552 distGS: 504^1950 520^5319 536^107 552^39
+[2026-12-17T12:51:37+0000] BS(10,8) progress sols=9866 restarts=11289 elapsed=240 best=552 distGS: 504^2612 520^7060 536^140 552^54
+[2026-12-17T12:52:37+0000] BS(10,8) progress sols=12356 restarts=14142 elapsed=300 best=552 distGS: 504^3276 520^8825 536^184 552^71
+[2026-12-17T12:53:37+0000] BS(10,8) progress sols=14925 restarts=17065 elapsed=360 best=552 distGS: 504^3942 520^10673 536^224 552^86
+[2026-12-17T12:54:37+0000] BS(10,8) progress sols=17448 restarts=19962 elapsed=420 best=552 distGS: 504^4654 520^12437 536^256 552^101
+[2026-12-17T12:55:37+0000] BS(10,8) progress sols=19827 restarts=22710 elapsed=480 best=552 distGS: 504^5321 520^14103 536^289 552^114
+[2026-12-17T12:56:37+0000] BS(10,8) progress sols=22164 restarts=25413 elapsed=540 best=552 distGS: 504^5961 520^15761 536^315 552^127
+[2026-12-17T12:57:37+0000] BS(10,8) restarts=28066 steps=955162059
+[2026-12-17T12:57:37+0000] base_seq10 DONE sols=24453 elapsed=600.0 rate=40.8/s globalBest=552
+[2026-12-17T12:57:37+0000] base_seq10 GS best=552 dist: 504^6574 520^17393 536^341 552^145
+[2026-12-17T12:57:37+0000] base_seq10 GS^T best=552 dist: 504^293 520^898 536^23 552^8
+[2026-12-17T12:57:37+0000] base_seq10 array WTquat hadamard 0/200
+[2026-12-17T12:57:37+0000] base_seq10 array Williamson hadamard 0/200
+[2026-12-17T12:57:37+0000] === base sequences BS(11,7) -> T-seq -> GS Z18 secs=600 seed=73223 ===
+[2026-12-17T12:58:37+0000] BS(11,7) progress sols=0 restarts=553 elapsed=60 best=-1 distGS: 
+[2026-12-17T12:59:37+0000] BS(11,7) progress sols=0 restarts=1113 elapsed=120 best=-1 distGS: 
+[2026-12-17T13:00:37+0000] BS(11,7) progress sols=0 restarts=1666 elapsed=180 best=-1 distGS: 
+[2026-12-17T13:01:37+0000] BS(11,7) progress sols=0 restarts=2192 elapsed=240 best=-1 distGS: 
+[2026-12-17T13:02:37+0000] BS(11,7) progress sols=0 restarts=2743 elapsed=300 best=-1 distGS: 
+[2026-12-17T13:03:37+0000] BS(11,7) progress sols=0 restarts=3296 elapsed=360 best=-1 distGS: 
+[2026-12-17T13:04:37+0000] BS(11,7) progress sols=0 restarts=3837 elapsed=420 best=-1 distGS: 
+[2026-12-17T13:05:37+0000] BS(11,7) progress sols=0 restarts=4373 elapsed=480 best=-1 distGS: 
+[2026-12-17T13:06:37+0000] BS(11,7) progress sols=0 restarts=4916 elapsed=540 best=-1 distGS: 
+[2026-12-17T13:07:37+0000] BS(11,7) restarts=5460 steps=1092000000
+[2026-12-17T13:07:37+0000] base_seq11 DONE sols=0 elapsed=600.0 rate=0.0/s globalBest=-1
+[2026-12-17T13:07:37+0000] base_seq11 GS best=0 dist: 
+[2026-12-17T13:07:37+0000] === doubling [[A,B],[A,-B]] + weave secs=500 seed=73224 ===
+[2026-12-17T13:07:37+0000] doubling trial=1 type=GS9Z3xZ3/PaleyIIEq new best nu=456 triple=0,1,4 spectrum={0^27,8^33,16^12} A=GS9Z3xZ3seq=-----++-+/-+-++++++/+-+-++-+-/+----++-+ B=PaleyII36 (B rand equiv, seed-stream) elapsed=0.0
+[2026-12-17T13:08:37+0000] doubling progress trials=21534 elapsed=60 rate=359/s best=456
+[2026-12-17T13:08:37+0000]   PaleyII/GS9Z9Eq trials=3803 best=456 dist: 456^3803
+[2026-12-17T13:08:37+0000]   GS9Z9/PaleyIIEq trials=3886 best=456 dist: 456^3886
+[2026-12-17T13:08:37+0000]   GS9Z9/GS9Z9Eq trials=2981 best=456 dist: 456^2981
+[2026-12-17T13:08:37+0000]   PaleyII/PaleyIIEq trials=2172 best=456 dist: 456^2172
+[2026-12-17T13:08:37+0000]   PaleyII/Will9Eq trials=1260 best=456 dist: 456^1260
+[2026-12-17T13:08:37+0000]   Will9/PaleyIIEq trials=1336 best=456 dist: 456^1336
+[2026-12-17T13:08:37+0000]   PaleyII/GS9Z3xZ3Eq trials=1763 best=456 dist: 456^1763
+[2026-12-17T13:08:37+0000]   GS9Z3xZ3/PaleyIIEq trials=1795 best=456 dist: 456^1795
+[2026-12-17T13:08:37+0000]   Weave2x36row trials=627 best=392 dist: 376^19 392^608
+[2026-12-17T13:08:37+0000]   Weave2x36col trials=634 best=456 dist: 456^634
+[2026-12-17T13:08:37+0000]   Weave36x2row trials=628 best=360 dist: 360^628
+[2026-12-17T13:08:37+0000]   Weave36x2col trials=649 best=360 dist: 360^649
+[2026-12-17T13:09:37+0000] doubling progress trials=43247 elapsed=120 rate=360/s best=456
+[2026-12-17T13:09:37+0000]   PaleyII/GS9Z9Eq trials=7719 best=456 dist: 456^7719
+[2026-12-17T13:09:37+0000]   GS9Z9/PaleyIIEq trials=7745 best=456 dist: 456^7745
+[2026-12-17T13:09:37+0000]   GS9Z9/GS9Z9Eq trials=6026 best=456 dist: 456^6026
+[2026-12-17T13:09:37+0000]   PaleyII/PaleyIIEq trials=4289 best=456 dist: 456^4289
+[2026-12-17T13:09:37+0000]   PaleyII/Will9Eq trials=2555 best=456 dist: 456^2555
+[2026-12-17T13:09:37+0000]   Will9/PaleyIIEq trials=2694 best=456 dist: 456^2694
+[2026-12-17T13:09:37+0000]   PaleyII/GS9Z3xZ3Eq trials=3492 best=456 dist: 456^3492
+[2026-12-17T13:09:37+0000]   GS9Z3xZ3/PaleyIIEq trials=3572 best=456 dist: 456^3572
+[2026-12-17T13:09:37+0000]   Weave2x36row trials=1254 best=392 dist: 376^35 392^1219
+[2026-12-17T13:09:37+0000]   Weave2x36col trials=1272 best=456 dist: 456^1272
+[2026-12-17T13:09:37+0000]   Weave36x2row trials=1324 best=360 dist: 360^1324
+[2026-12-17T13:09:37+0000]   Weave36x2col trials=1305 best=360 dist: 360^1305
+[2026-12-17T13:10:37+0000] doubling progress trials=64798 elapsed=180 rate=360/s best=456
+[2026-12-17T13:10:37+0000]   PaleyII/GS9Z9Eq trials=11593 best=456 dist: 456^11593
+[2026-12-17T13:10:37+0000]   GS9Z9/PaleyIIEq trials=11701 best=456 dist: 456^11701
+[2026-12-17T13:10:37+0000]   GS9Z9/GS9Z9Eq trials=9045 best=456 dist: 456^9045
+[2026-12-17T13:10:37+0000]   PaleyII/PaleyIIEq trials=6360 best=456 dist: 456^6360
+[2026-12-17T13:10:37+0000]   PaleyII/Will9Eq trials=3841 best=456 dist: 456^3841
+[2026-12-17T13:10:37+0000]   Will9/PaleyIIEq trials=4013 best=456 dist: 456^4013
+[2026-12-17T13:10:37+0000]   PaleyII/GS9Z3xZ3Eq trials=5190 best=456 dist: 456^5190
+[2026-12-17T13:10:37+0000]   GS9Z3xZ3/PaleyIIEq trials=5295 best=456 dist: 456^5295
+[2026-12-17T13:10:37+0000]   Weave2x36row trials=1900 best=392 dist: 376^52 392^1848
+[2026-12-17T13:10:37+0000]   Weave2x36col trials=1947 best=456 dist: 456^1947
+[2026-12-17T13:10:37+0000]   Weave36x2row trials=1955 best=360 dist: 360^1955
+[2026-12-17T13:10:37+0000]   Weave36x2col trials=1958 best=360 dist: 360^1958
+[2026-12-17T13:11:37+0000] doubling progress trials=86144 elapsed=240 rate=359/s best=456
+[2026-12-17T13:11:37+0000]   PaleyII/GS9Z9Eq trials=15384 best=456 dist: 456^15384
+[2026-12-17T13:11:37+0000]   GS9Z9/PaleyIIEq trials=15608 best=456 dist: 456^15608
+[2026-12-17T13:11:37+0000]   GS9Z9/GS9Z9Eq trials=12011 best=456 dist: 456^12011
+[2026-12-17T13:11:37+0000]   PaleyII/PaleyIIEq trials=8466 best=456 dist: 456^8466
+[2026-12-17T13:11:37+0000]   PaleyII/Will9Eq trials=5142 best=456 dist: 456^5142
+[2026-12-17T13:11:37+0000]   Will9/PaleyIIEq trials=5240 best=456 dist: 456^5240
+[2026-12-17T13:11:37+0000]   PaleyII/GS9Z3xZ3Eq trials=6967 best=456 dist: 456^6967
+[2026-12-17T13:11:37+0000]   GS9Z3xZ3/PaleyIIEq trials=7025 best=456 dist: 456^7025
+[2026-12-17T13:11:37+0000]   Weave2x36row trials=2531 best=392 dist: 376^62 392^2469
+[2026-12-17T13:11:37+0000]   Weave2x36col trials=2581 best=456 dist: 456^2581
+[2026-12-17T13:11:37+0000]   Weave36x2row trials=2610 best=360 dist: 360^2610
+[2026-12-17T13:11:37+0000]   Weave36x2col trials=2579 best=360 dist: 360^2579
+[2026-12-17T13:12:37+0000] doubling progress trials=106704 elapsed=300 rate=356/s best=456
+[2026-12-17T13:12:37+0000]   PaleyII/GS9Z9Eq trials=19093 best=456 dist: 456^19093
+[2026-12-17T13:12:37+0000]   GS9Z9/PaleyIIEq trials=19208 best=456 dist: 456^19208
+[2026-12-17T13:12:37+0000]   GS9Z9/GS9Z9Eq trials=14992 best=456 dist: 456^14992
+[2026-12-17T13:12:37+0000]   PaleyII/PaleyIIEq trials=10546 best=456 dist: 456^10546
+[2026-12-17T13:12:37+0000]   PaleyII/Will9Eq trials=6346 best=456 dist: 456^6346
+[2026-12-17T13:12:37+0000]   Will9/PaleyIIEq trials=6485 best=456 dist: 456^6485
+[2026-12-17T13:12:37+0000]   PaleyII/GS9Z3xZ3Eq trials=8669 best=456 dist: 456^8669
+[2026-12-17T13:12:37+0000]   GS9Z3xZ3/PaleyIIEq trials=8690 best=456 dist: 456^8690
+[2026-12-17T13:12:37+0000]   Weave2x36row trials=3117 best=392 dist: 376^72 392^3045
+[2026-12-17T13:12:37+0000]   Weave2x36col trials=3168 best=456 dist: 456^3168
+[2026-12-17T13:12:37+0000]   Weave36x2row trials=3243 best=360 dist: 360^3243
+[2026-12-17T13:12:37+0000]   Weave36x2col trials=3147 best=360 dist: 360^3147
+[2026-12-17T13:13:37+0000] doubling progress trials=128106 elapsed=360 rate=356/s best=456
+[2026-12-17T13:13:37+0000]   PaleyII/GS9Z9Eq trials=22954 best=456 dist: 456^22954
+[2026-12-17T13:13:37+0000]   GS9Z9/PaleyIIEq trials=23153 best=456 dist: 456^23153
+[2026-12-17T13:13:37+0000]   GS9Z9/GS9Z9Eq trials=17938 best=456 dist: 456^17938
+[2026-12-17T13:13:37+0000]   PaleyII/PaleyIIEq trials=12646 best=456 dist: 456^12646
+[2026-12-17T13:13:37+0000]   PaleyII/Will9Eq trials=7657 best=456 dist: 456^7657
+[2026-12-17T13:13:37+0000]   Will9/PaleyIIEq trials=7727 best=456 dist: 456^7727
+[2026-12-17T13:13:37+0000]   PaleyII/GS9Z3xZ3Eq trials=10350 best=456 dist: 456^10350
+[2026-12-17T13:13:37+0000]   GS9Z3xZ3/PaleyIIEq trials=10416 best=456 dist: 456^10416
+[2026-12-17T13:13:37+0000]   Weave2x36row trials=3771 best=392 dist: 376^83 392^3688
+[2026-12-17T13:13:37+0000]   Weave2x36col trials=3815 best=456 dist: 456^3815
+[2026-12-17T13:13:37+0000]   Weave36x2row trials=3901 best=360 dist: 360^3901
+[2026-12-17T13:13:37+0000]   Weave36x2col trials=3778 best=360 dist: 360^3778
+[2026-12-17T13:14:37+0000] doubling progress trials=149647 elapsed=420 rate=356/s best=456
+[2026-12-17T13:14:37+0000]   PaleyII/GS9Z9Eq trials=26882 best=456 dist: 456^26882
+[2026-12-17T13:14:37+0000]   GS9Z9/PaleyIIEq trials=26943 best=456 dist: 456^26943
+[2026-12-17T13:14:37+0000]   GS9Z9/GS9Z9Eq trials=20936 best=456 dist: 456^20936
+[2026-12-17T13:14:37+0000]   PaleyII/PaleyIIEq trials=14777 best=456 dist: 456^14777
+[2026-12-17T13:14:37+0000]   PaleyII/Will9Eq trials=8947 best=456 dist: 456^8947
+[2026-12-17T13:14:37+0000]   Will9/PaleyIIEq trials=9026 best=456 dist: 456^9026
+[2026-12-17T13:14:37+0000]   PaleyII/GS9Z3xZ3Eq trials=12026 best=456 dist: 456^12026
+[2026-12-17T13:14:37+0000]   GS9Z3xZ3/PaleyIIEq trials=12203 best=456 dist: 456^12203
+[2026-12-17T13:14:37+0000]   Weave2x36row trials=4445 best=392 dist: 376^99 392^4346
+[2026-12-17T13:14:37+0000]   Weave2x36col trials=4477 best=456 dist: 456^4477
+[2026-12-17T13:14:37+0000]   Weave36x2row trials=4544 best=360 dist: 360^4544
+[2026-12-17T13:14:37+0000]   Weave36x2col trials=4441 best=360 dist: 360^4441
+[2026-12-17T13:15:37+0000] doubling progress trials=171080 elapsed=480 rate=356/s best=456
+[2026-12-17T13:15:37+0000]   PaleyII/GS9Z9Eq trials=30736 best=456 dist: 456^30736
+[2026-12-17T13:15:37+0000]   GS9Z9/PaleyIIEq trials=30767 best=456 dist: 456^30767
+[2026-12-17T13:15:37+0000]   GS9Z9/GS9Z9Eq trials=23917 best=456 dist: 456^23917
+[2026-12-17T13:15:37+0000]   PaleyII/PaleyIIEq trials=16953 best=456 dist: 456^16953
+[2026-12-17T13:15:37+0000]   PaleyII/Will9Eq trials=10247 best=456 dist: 456^10247
+[2026-12-17T13:15:37+0000]   Will9/PaleyIIEq trials=10269 best=456 dist: 456^10269
+[2026-12-17T13:15:37+0000]   PaleyII/GS9Z3xZ3Eq trials=13787 best=456 dist: 456^13787
+[2026-12-17T13:15:37+0000]   GS9Z3xZ3/PaleyIIEq trials=13901 best=456 dist: 456^13901
+[2026-12-17T13:15:37+0000]   Weave2x36row trials=5108 best=392 dist: 376^113 392^4995
+[2026-12-17T13:15:37+0000]   Weave2x36col trials=5122 best=456 dist: 456^5122
+[2026-12-17T13:15:37+0000]   Weave36x2row trials=5215 best=360 dist: 360^5215
+[2026-12-17T13:15:37+0000]   Weave36x2col trials=5058 best=360 dist: 360^5058
+[2026-12-17T13:15:57+0000] doubling DONE trials=178307 elapsed=500.0 rate=357/s best=456
+[2026-12-17T13:15:57+0000]   PaleyII/GS9Z9Eq trials=32086 best=456 dist: 456^32086
+[2026-12-17T13:15:57+0000]   GS9Z9/PaleyIIEq trials=32063 best=456 dist: 456^32063
+[2026-12-17T13:15:57+0000]   GS9Z9/GS9Z9Eq trials=24916 best=456 dist: 456^24916
+[2026-12-17T13:15:57+0000]   PaleyII/PaleyIIEq trials=17711 best=456 dist: 456^17711
+[2026-12-17T13:15:57+0000]   PaleyII/Will9Eq trials=10687 best=456 dist: 456^10687
+[2026-12-17T13:15:57+0000]   Will9/PaleyIIEq trials=10673 best=456 dist: 456^10673
+[2026-12-17T13:15:57+0000]   PaleyII/GS9Z3xZ3Eq trials=14365 best=456 dist: 456^14365
+[2026-12-17T13:15:57+0000]   GS9Z3xZ3/PaleyIIEq trials=14450 best=456 dist: 456^14450
+[2026-12-17T13:15:57+0000]   Weave2x36row trials=5305 best=392 dist: 376^118 392^5187
+[2026-12-17T13:15:57+0000]   Weave2x36col trials=5333 best=456 dist: 456^5333
+[2026-12-17T13:15:57+0000]   Weave36x2row trials=5435 best=360 dist: 360^5435
+[2026-12-17T13:15:57+0000]   Weave36x2col trials=5283 best=360 dist: 360^5283

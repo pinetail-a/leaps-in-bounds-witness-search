@@ -1,0 +1,88 @@
+[2026-12-17T12:35:57+0000] === deterministic families seed=73001 ===
+THEORY cap nu<=584; nu near top in {...,552,568,584}; record needs nu=584 (mu=182); incumbent mu=178 (nu=568)
+[2026-12-17T12:35:57+0000] PaleyI71 hadamard=1 triples=59640 nu_max=456 mu=150.0 best_triple=0,1,2 spectrum={0^27,8^33,16^12}
+[2026-12-17T12:35:57+0000] SAVED best73_PaleyI71_456.txt (PaleyI71 nu=456)
+[2026-12-17T12:35:57+0000] PaleyI71T hadamard=1 triples=59640 nu_max=456 mu=150.0 best_triple=0,1,2 spectrum={0^27,8^33,16^12}
+[2026-12-17T12:35:57+0000] PaleyII36 hadamard=1
+[2026-12-17T12:35:57+0000] Kron_PaleyII36xH2 hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,2,4 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:35:57+0000] Kron_H2xPaleyII36 hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,1,2 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:35:57+0000] Kron_PaleyII36TxH2 hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,2,4 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:35:57+0000] Dbl_P36_P36 hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,1,2 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:35:57+0000] Dbl_P36_P36T hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,1,2 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:35:57+0000] Dbl_P36T_P36 hadamard=1 triples=59640 nu_max=360 mu=126.0 best_triple=0,1,2 spectrum={0^39,8^27,24^6}
+[2026-12-17T12:36:03+0000] Weave 2x36PaleyII mode=row N=2000 best=392 nu dist: 376^34 392^1966
+[2026-12-17T12:36:08+0000] Weave 2x36PaleyII mode=col N=2000 best=456 nu dist: 456^2000
+[2026-12-17T12:36:14+0000] Weave 36x2PaleyII mode=row N=2000 best=360 nu dist: 360^2000
+[2026-12-17T12:36:19+0000] Weave 36x2PaleyII mode=col N=2000 best=360 nu dist: 360^2000
+[2026-12-17T12:36:19+0000] === deterministic done ===
+[2026-12-17T12:36:19+0000] === GS MITM(rejection) group=Z18 secs=1200 seed=73201 reps=9 building sampler ===
+[2026-12-17T12:36:20+0000] GS MITM Z18 sampler built: PAF vecs=3456 build=0.2s
+[2026-12-17T12:36:20+0000] gs_mitm_Z18 sol=1 GS new best nu=520 triple=22,35,51 spectrum={0^15,8^49,16^8} seq=-+---++----++-----/++--++--+--+--+-++/---+--+----++++++-/++-+++--+-+-+-+-+- elapsed=0.0
+[2026-12-17T12:36:20+0000] gs_mitm_Z18 sol=4 GS new best nu=536 triple=26,41,55 spectrum={0^12,8^53,16^7} seq=+----+--++++-++-++/-+++++-+++-++-++-+/-+-++++++---+-++--/-+-+-+++--++----++ elapsed=0.0
+[2026-12-17T12:36:20+0000] gs_mitm_Z18 sol=37 GS new best nu=552 triple=20,26,32 spectrum={0^9,8^57,16^6} seq=+++----++-+++-+++-/---++-+-+--++-++++/+-----+-----++-++-/+-+-++-+---++----- elapsed=0.1
+[2026-12-17T12:36:20+0000] SAVED best73_gs_mitm_Z18_GS_552.txt (gs_mitm_Z18 GS seq=+++----++-+++-+++-/---++-+-+--++-++++/+-----+-----++-++-/+-+-++-+---++-----)
+[2026-12-17T12:36:35+0000] gs_mitm_Z18 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:36:35+0000] gs_mitm_Z18 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:37:20+0000] GS MITM Z18 progress attempts=16123622 sols=16257 elapsed=60 solrate=271/s best=552 distGS: 504^2702 520^12928 536^319 552^308
+[2026-12-17T12:38:20+0000] GS MITM Z18 progress attempts=31710378 sols=32238 elapsed=120 solrate=269/s best=552 distGS: 504^5336 520^25715 536^608 552^579
+[2026-12-17T12:39:20+0000] GS MITM Z18 progress attempts=48420764 sols=49531 elapsed=180 solrate=275/s best=552 distGS: 504^8094 520^39564 536^966 552^907
+[2026-12-17T12:40:20+0000] GS MITM Z18 progress attempts=64749561 sols=66191 elapsed=240 solrate=276/s best=552 distGS: 504^10878 520^52761 536^1317 552^1235
+[2026-12-17T12:41:20+0000] GS MITM Z18 progress attempts=81725688 sols=83244 elapsed=300 solrate=277/s best=552 distGS: 504^13688 520^66338 536^1669 552^1549
+[2026-12-17T12:42:20+0000] GS MITM Z18 progress attempts=98134281 sols=99848 elapsed=360 solrate=277/s best=552 distGS: 504^16440 520^79543 536^2009 552^1856
+[2026-12-17T12:43:20+0000] GS MITM Z18 progress attempts=114683240 sols=116600 elapsed=420 solrate=278/s best=552 distGS: 504^19161 520^92938 536^2347 552^2154
+[2026-12-17T12:44:20+0000] GS MITM Z18 progress attempts=131989021 sols=133998 elapsed=480 solrate=279/s best=552 distGS: 504^22053 520^106787 536^2696 552^2462
+[2026-12-17T12:45:20+0000] GS MITM Z18 progress attempts=148787850 sols=151340 elapsed=540 solrate=280/s best=552 distGS: 504^24864 520^120677 536^3008 552^2791
+[2026-12-17T12:46:20+0000] GS MITM Z18 progress attempts=164735921 sols=167506 elapsed=600 solrate=279/s best=552 distGS: 504^27505 520^133595 536^3308 552^3098
+[2026-12-17T12:47:20+0000] GS MITM Z18 progress attempts=180852859 sols=183795 elapsed=660 solrate=278/s best=552 distGS: 504^30133 520^146604 536^3626 552^3432
+[2026-12-17T12:48:20+0000] GS MITM Z18 progress attempts=197436135 sols=200692 elapsed=720 solrate=279/s best=552 distGS: 504^32876 520^160072 536^3988 552^3756
+[2026-12-17T12:49:20+0000] GS MITM Z18 progress attempts=214348196 sols=217866 elapsed=780 solrate=279/s best=552 distGS: 504^35696 520^173766 536^4327 552^4077
+[2026-12-17T12:50:20+0000] GS MITM Z18 progress attempts=230783352 sols=234506 elapsed=840 solrate=279/s best=552 distGS: 504^38443 520^187003 536^4675 552^4385
+[2026-12-17T12:50:21+0000] gs_mitm_Z18 sol=234869 GS new best nu=568 triple=8,27,31 spectrum={0^6,8^61,16^5} seq=+-+-++-++++++-+-+-/++------+++-++-++-/-++----++++-++---+/+---++---++----+-- elapsed=841.1
+[2026-12-17T12:50:21+0000] SAVED best73_gs_mitm_Z18_GS_568.txt (gs_mitm_Z18 GS seq=+-+-++-++++++-+-+-/++------+++-++-++-/-++----++++-++---+/+---++---++----+--)
+[2026-12-17T12:51:20+0000] GS MITM Z18 progress attempts=247657241 sols=251640 elapsed=900 solrate=280/s best=568 distGS: 504^41293 520^200613 536^5001 552^4732 568^1
+[2026-12-17T12:52:20+0000] GS MITM Z18 progress attempts=264280326 sols=268574 elapsed=960 solrate=280/s best=568 distGS: 504^44052 520^214109 536^5382 552^5030 568^1
+[2026-12-17T12:53:20+0000] GS MITM Z18 progress attempts=281440336 sols=286000 elapsed=1020 solrate=280/s best=568 distGS: 504^46821 520^228049 536^5742 552^5387 568^1
+[2026-12-17T12:54:20+0000] GS MITM Z18 progress attempts=297502766 sols=302537 elapsed=1080 solrate=280/s best=568 distGS: 504^49471 520^241277 536^6069 552^5719 568^1
+[2026-12-17T12:55:20+0000] GS MITM Z18 progress attempts=313988472 sols=319347 elapsed=1140 solrate=280/s best=568 distGS: 504^52168 520^254754 536^6410 552^6014 568^1
+[2026-12-17T12:56:20+0000] GS MITM Z18 attempts=331096711 hitrate=0.001017
+[2026-12-17T12:56:20+0000] gs_mitm_Z18 DONE sols=336778 elapsed=1200.0 rate=280.6/s globalBest=568
+[2026-12-17T12:56:20+0000] gs_mitm_Z18 GS best=568 dist: 504^55003 520^268700 536^6737 552^6337 568^1
+[2026-12-17T12:56:20+0000] gs_mitm_Z18 GS^T best=552 dist: 504^2715 520^13470 536^348 552^305
+[2026-12-17T12:56:20+0000] gs_mitm_Z18 array WTquat hadamard 0/200
+[2026-12-17T12:56:20+0000] gs_mitm_Z18 array Williamson hadamard 0/200
+[2026-12-17T12:56:51+0000] GS MITM Z18 best-seq relative translations (5832 x2 transpose) best=568 dist: 504^2916 520^5832 568^2916
+[2026-12-17T12:56:51+0000] === GS MITM(rejection) group=Z6xZ3 secs=1200 seed=73202 reps=9 building sampler ===
+[2026-12-17T12:56:52+0000] GS MITM Z6xZ3 sampler built: PAF vecs=3060 build=0.2s
+[2026-12-17T12:56:52+0000] gs_mitm_Z6xZ3 sol=1 GS new best nu=520 triple=1,9,60 spectrum={0^15,8^49,16^8} seq=-+-+++--++++++--++/++-++-+-+--+---++-/-++++-++++++-+-+--/-++-++----++-+-+-+ elapsed=0.1
+[2026-12-17T12:56:52+0000] gs_mitm_Z6xZ3 sol=24 GS new best nu=552 triple=36,44,52 spectrum={0^9,8^57,16^6} seq=+---+--++-+--+++++/+---++------+-+---/-++--+++---++-++-+/-+---+--+-+++--+++ elapsed=0.2
+[2026-12-17T12:56:52+0000] SAVED best73_gs_mitm_Z6xZ3_GS_552.txt (gs_mitm_Z6xZ3 GS seq=+---+--++-+--+++++/+---++------+-+---/-++--+++---++-++-+/-+---+--+-+++--+++)
+[2026-12-17T12:57:05+0000] gs_mitm_Z6xZ3 array Williamson: 0/200 Hadamard, dropped
+[2026-12-17T12:57:05+0000] gs_mitm_Z6xZ3 array WTquat: 0/200 Hadamard, dropped
+[2026-12-17T12:57:52+0000] GS MITM Z6xZ3 progress attempts=16948744 sols=17441 elapsed=60 solrate=290/s best=552 distGS: 504^2640 520^13215 536^382 552^1204
+[2026-12-17T12:58:52+0000] GS MITM Z6xZ3 progress attempts=34160740 sols=34917 elapsed=120 solrate=291/s best=552 distGS: 504^5299 520^26452 536^760 552^2406
+[2026-12-17T12:59:52+0000] GS MITM Z6xZ3 progress attempts=51014105 sols=51817 elapsed=180 solrate=288/s best=552 distGS: 504^7938 520^39276 536^1104 552^3499
+[2026-12-17T13:00:52+0000] GS MITM Z6xZ3 progress attempts=67997246 sols=68934 elapsed=240 solrate=287/s best=568 distGS: 504^10586 520^52220 536^1468 552^4660
+[2026-12-17T13:01:52+0000] GS MITM Z6xZ3 progress attempts=84965437 sols=85995 elapsed=300 solrate=287/s best=568 distGS: 504^13234 520^65155 536^1810 552^5796
+[2026-12-17T13:02:52+0000] GS MITM Z6xZ3 progress attempts=100832591 sols=102199 elapsed=360 solrate=284/s best=568 distGS: 488^1 504^15761 520^77449 536^2105 552^6883
+[2026-12-17T13:03:52+0000] GS MITM Z6xZ3 progress attempts=117882242 sols=119359 elapsed=420 solrate=284/s best=568 distGS: 488^1 504^18414 520^90412 536^2465 552^8067
+[2026-12-17T13:04:52+0000] GS MITM Z6xZ3 progress attempts=134807758 sols=136342 elapsed=480 solrate=284/s best=568 distGS: 488^1 504^21042 520^103221 536^2850 552^9228
+[2026-12-17T13:04:58+0000] gs_mitm_Z6xZ3 sol=138053 GS new best nu=568 triple=2,9,16 spectrum={0^6,8^61,16^5} seq=-+-+--+-++-----++-/-+++-+------++----/+----++--++-+-+---/-++-++++-+-+-++--- elapsed=486.3
+[2026-12-17T13:04:58+0000] SAVED best73_gs_mitm_Z6xZ3_GS_568.txt (gs_mitm_Z6xZ3 GS seq=-+-+--+-++-----++-/-+++-+------++----/+----++--++-+-+---/-++-++++-+-+-++---)
+[2026-12-17T13:05:52+0000] GS MITM Z6xZ3 progress attempts=151734409 sols=153430 elapsed=540 solrate=284/s best=568 distGS: 488^1 504^23694 520^116144 536^3195 552^10395 568^1
+[2026-12-17T13:06:52+0000] GS MITM Z6xZ3 progress attempts=168919267 sols=170589 elapsed=600 solrate=284/s best=568 distGS: 488^1 504^26293 520^129189 536^3552 552^11553 568^1
+[2026-12-17T13:07:52+0000] GS MITM Z6xZ3 progress attempts=186173711 sols=187808 elapsed=660 solrate=285/s best=568 distGS: 488^1 504^28856 520^142381 536^3911 552^12658 568^1
+[2026-12-17T13:08:52+0000] GS MITM Z6xZ3 progress attempts=202470528 sols=204265 elapsed=720 solrate=284/s best=568 distGS: 488^1 504^31365 520^154879 536^4238 552^13779 568^3
+[2026-12-17T13:09:52+0000] GS MITM Z6xZ3 progress attempts=219486933 sols=221129 elapsed=780 solrate=283/s best=568 distGS: 488^2 504^34048 520^167576 536^4584 552^14916 568^3
+[2026-12-17T13:10:52+0000] GS MITM Z6xZ3 progress attempts=236268190 sols=238202 elapsed=840 solrate=284/s best=568 distGS: 488^2 504^36643 520^180577 536^4938 552^16039 568^3
+[2026-12-17T13:11:52+0000] GS MITM Z6xZ3 progress attempts=252269907 sols=253935 elapsed=900 solrate=282/s best=568 distGS: 488^3 504^39112 520^192410 536^5269 552^17138 568^3
+[2026-12-17T13:12:52+0000] GS MITM Z6xZ3 progress attempts=268467694 sols=270336 elapsed=960 solrate=282/s best=568 distGS: 488^3 504^41690 520^204717 536^5621 552^18302 568^3
+[2026-12-17T13:13:52+0000] GS MITM Z6xZ3 progress attempts=285064059 sols=286987 elapsed=1020 solrate=281/s best=568 distGS: 488^3 504^44237 520^217401 536^5960 552^19383 568^3
+[2026-12-17T13:14:52+0000] GS MITM Z6xZ3 progress attempts=301295790 sols=303210 elapsed=1080 solrate=281/s best=568 distGS: 488^3 504^46775 520^229616 536^6307 552^20506 568^3
+[2026-12-17T13:15:52+0000] GS MITM Z6xZ3 progress attempts=318069858 sols=320214 elapsed=1140 solrate=281/s best=568 distGS: 488^3 504^49442 520^242454 536^6651 552^21661 568^3
+[2026-12-17T13:16:52+0000] GS MITM Z6xZ3 attempts=365470056 hitrate=0.001006
+[2026-12-17T13:16:52+0000] gs_mitm_Z6xZ3 DONE sols=367797 elapsed=1200.0 rate=306.5/s globalBest=568
+[2026-12-17T13:16:52+0000] gs_mitm_Z6xZ3 GS best=568 dist: 488^3 504^57040 520^278372 536^7598 552^24780 568^4
+[2026-12-17T13:16:52+0000] gs_mitm_Z6xZ3 GS^T best=568 dist: 504^2854 520^13930 536^371 552^1233 568^1
+[2026-12-17T13:16:52+0000] gs_mitm_Z6xZ3 array WTquat hadamard 0/200
+[2026-12-17T13:16:52+0000] gs_mitm_Z6xZ3 array Williamson hadamard 0/200
+[2026-12-17T13:17:02+0000] GS MITM Z6xZ3 best-seq relative translations (5832 x2 transpose) best=568 dist: 504^5832 520^2916 568^2916

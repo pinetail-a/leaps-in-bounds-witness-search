@@ -1,0 +1,15 @@
+[2026-12-17T12:30:57+0000] === doubling [[A,B],[A,-B]] + weave secs=25 seed=73102 ===
+[2026-12-17T12:30:57+0000] doubling trial=1 type=PaleyII/GS9Z9Eq new best nu=456 triple=0,1,2 spectrum={0^27,8^33,16^12} A=PaleyII36 B=GS9Z9seq=-------++/++---+++-/-+++-+--+/+++-++-+- (B rand equiv, seed-stream) elapsed=0.0
+[2026-12-17T12:31:22+0000] doubling DONE trials=8493 elapsed=25.0 rate=340/s best=456
+[2026-12-17T12:31:22+0000]   PaleyII/GS9Z9Eq trials=1590 best=456 dist: 456^1590
+[2026-12-17T12:31:22+0000]   GS9Z9/PaleyIIEq trials=1454 best=456 dist: 456^1454
+[2026-12-17T12:31:22+0000]   GS9Z9/GS9Z9Eq trials=1169 best=456 dist: 456^1169
+[2026-12-17T12:31:22+0000]   PaleyII/PaleyIIEq trials=824 best=456 dist: 456^824
+[2026-12-17T12:31:22+0000]   PaleyII/Will9Eq trials=531 best=456 dist: 456^531
+[2026-12-17T12:31:22+0000]   Will9/PaleyIIEq trials=546 best=456 dist: 456^546
+[2026-12-17T12:31:22+0000]   PaleyII/GS9Z3xZ3Eq trials=674 best=456 dist: 456^674
+[2026-12-17T12:31:22+0000]   GS9Z3xZ3/PaleyIIEq trials=733 best=456 dist: 456^733
+[2026-12-17T12:31:22+0000]   Weave2x36row trials=208 best=392 dist: 376^5 392^203
+[2026-12-17T12:31:22+0000]   Weave2x36col trials=251 best=456 dist: 456^251
+[2026-12-17T12:31:22+0000]   Weave36x2row trials=274 best=360 dist: 360^274
+[2026-12-17T12:31:22+0000]   Weave36x2col trials=239 best=360 dist: 360^239

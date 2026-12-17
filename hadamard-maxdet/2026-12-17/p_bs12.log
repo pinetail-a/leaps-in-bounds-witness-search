@@ -1,0 +1,9 @@
+[2026-12-17T12:31:49+0000] === base sequences BS(12,6) -> T-seq -> GS Z18 secs=25 seed=73114 ===
+[2026-12-17T12:31:49+0000] base_seq12 sol=1 GS new best nu=520 triple=1,33,51 spectrum={0^14,8^52,16^5,24^1} seq=-+--++----+-+-+---/-+--++----+--+-+++/+-++------+-++---+/+-++------+---+++- elapsed=0.1
+[2026-12-17T12:31:53+0000] base_seq12 sol=76 GS new best nu=536 triple=1,24,41 spectrum={0^12,8^53,16^7} seq=-+++-----+------+-/-+++-----+--++++-+/--+++-+-+--+--+--+/--+++-+-+--+++-++- elapsed=4.0
+[2026-12-17T12:32:14+0000] BS(12,6) restarts=721 steps=41719395
+[2026-12-17T12:32:14+0000] base_seq12 DONE sols=541 elapsed=25.1 rate=21.6/s globalBest=536
+[2026-12-17T12:32:14+0000] base_seq12 GS best=536 dist: 504^103 520^429 536^9
+[2026-12-17T12:32:14+0000] base_seq12 GS^T best=536 dist: 504^7 520^19 536^1
+[2026-12-17T12:32:14+0000] base_seq12 array WTquat hadamard 0/108
+[2026-12-17T12:32:14+0000] base_seq12 array Williamson hadamard 0/108
