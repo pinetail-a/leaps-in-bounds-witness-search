@@ -1,0 +1,26 @@
+=== K5(4,1)<=50 seed 101 2026-12-17T00:56:20+00:00
+t=84.6 best_uncovered=6 steps=105311773
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=716449094 accepts=424169267 ball=17 N=625
+=== K5(4,1)<=50 seed 102 2026-12-17T01:06:20+00:00
+t=83.8 best_uncovered=6 steps=103046269
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=707970902 accepts=418816190 ball=17 N=625
+=== K5(4,1)<=50 seed 103 2026-12-17T01:16:20+00:00
+t=86.5 best_uncovered=6 steps=104451319
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=701103626 accepts=414806903 ball=17 N=625
+=== K5(4,1)<=50 seed 104 2026-12-17T01:26:20+00:00
+t=83.8 best_uncovered=6 steps=103588899
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=711569194 accepts=421329291 ball=17 N=625
+=== K5(4,1)<=50 seed 105 2026-12-17T01:36:20+00:00
+t=85.1 best_uncovered=6 steps=104764549
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=710562933 accepts=420671809 ball=17 N=625
+=== K5(4,1)<=50 seed 106 2026-12-17T01:46:20+00:00
+=== K5(4,1)<=50 seed 106 2026-12-17T01:46:49+00:00 (resume after 50min exec cap)
+t=84.1 best_uncovered=6 steps=103761080
+RESULT q=5 n=4 R=1 M=50 best_uncovered=6 steps=711168180 accepts=420864808 ball=17 N=625
+=== K5(4,1)<=51 seed 201 2026-12-17T01:56:49+00:00
+t=87.3 best_uncovered=3 steps=108185196
+RESULT q=5 n=4 R=1 M=51 best_uncovered=3 steps=715233321 accepts=427813122 ball=17 N=625
+=== K5(4,1)<=51 seed 202 2026-12-17T02:06:49+00:00
+t=85.7 best_uncovered=3 steps=106768190
+RESULT q=5 n=4 R=1 M=51 best_uncovered=3 steps=715085431 accepts=427327263 ball=17 N=625
+DONECOV

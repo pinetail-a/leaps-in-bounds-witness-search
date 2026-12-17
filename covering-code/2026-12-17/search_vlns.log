@@ -1,0 +1,9 @@
+=== VLNS 51 2026-12-17T03:30:27+00:00
+it 2468 k=5 size=51 unc=3 OPTIMAL
+it 2476 k=20 size=51 unc=3 OPTIMAL
+done iters 2476 best (3, 51)
+=== VLNS 50 2026-12-17T04:00:30+00:00
+it 2683 k=12 size=50 unc=6 OPTIMAL
+it 2691 k=15 size=50 unc=6 OPTIMAL
+done iters 2694 best (6, 50)
+DONEVLNS
