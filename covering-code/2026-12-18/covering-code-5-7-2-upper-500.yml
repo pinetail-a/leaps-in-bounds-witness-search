@@ -1,0 +1,18 @@
+constant: covering-code-5-7-2
+bound: upper
+value: 500
+kind: witness
+witness:
+  format: codewords
+  data: |
+    0000323
+    0010301
+    0004220
+    0330000
+  linear:
+  - '0011134'
+  - '0103233'
+  - '1002133'
+submitted_by: pinetail-a
+date: 2026-12-18
+notes: 'Found by the matrix method: a union of 4 cosets of a linear [7, 3] code over GF(5) with parity-check matrix H (r = 4), where the columns of H and the coset syndromes were found together by simulated annealing with focused local search (the cost is the number of syndromes not within 2 columns of a coset), with computational AI assistance. This improves the previously recorded upper bound K5(7,2) <= 525.'
