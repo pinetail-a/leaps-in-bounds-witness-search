@@ -1,0 +1,22 @@
+constant: covering-code-2-15-3
+bound: upper
+value: 112
+kind: witness
+witness:
+  format: codewords
+  data: |
+    110110001010000
+    110000110100000
+    110000011010000
+    110100000000000
+    101100101110000
+    101010110100000
+    101000010000000
+  linear:
+  - '101011011101000'
+  - '011111111110100'
+  - '110001010110010'
+  - '111110010000001'
+submitted_by: pinetail-a
+date: 2026-12-18
+notes: 'Found by the matrix method: a union of 7 cosets of a linear [15, 4] code over GF(2) with parity-check matrix [I | A], where the columns of A and the coset syndromes were found together by simulated annealing (moves change one syndrome or one column; the cost is the number of syndromes not within 3 columns of a coset), with computational AI assistance.'
