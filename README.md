@@ -19,6 +19,8 @@
 | **Zarankiewicz** | `zarankiewicz-33-2` | $\le 203$ | **$\le 202$** | $-1$ | 次数6周りの `slackCost` 会計＋重い行2本以上の低次数列共有による $K_{2,2}$ 強制（Lean 4） | [#454](https://github.com/daniel-munro/leaps-in-bounds/pull/454) |
 | **Rectilinear Crossing** | `rectilinear-crossing`（17件: $n=61..100$） | 各現行上界 | **計 -89 交点**（最大 $n=99$: -38） | $-89$ | 1D Arrangement Ray Sweep（80-bit `long double` フィラメント指向・周期SA・2点 Ejection Chain・近接ペア同時回転・凸包外射影リマッピング） | [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465) |
 | **Rectilinear Crossing** | `rectilinear-crossing`（35件: $n=42..100$） | 各現行上界（#495後） | **計 -456 交点**（最大 $n=99$: -88） | $-456$ | 256-bit 有理数 1D ラインスウィープ・2D 直交バウンス・2-opt Ejection・Delete-$k$・テレポート掃引・サブ整数自動ズーム・Cross-$n$ カスケード | [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506) |
+| **Rectilinear Crossing** | `rectilinear-crossing`（18件: $n=51..100$） | 各現行上界 | **計 -104 交点** | $-104$ | NVIDIA L4 GPU 並列 1D ラインスウィープ・2-opt/3-opt・Cross-$n$ カスケード | [#905](https://github.com/daniel-munro/leaps-in-bounds/pull/905) |
+| **Three-Color Ramsey** | `R(4,7,7)`, `R(4,7,10)`, `R(6,6,8)`, `R(4,6,10)`, `R(6,6,9)`（計5件） | 1145 / 1873 / 2021 / 1393 / 2930 | **1225 / 1921 / 2036 / 1404 / 2931** | **計 +155**（+80, +48, +15, +11, +1） | CRT 純巡回 $\mathbb{Z}_t \times \mathrm{GF}(101)$ Paley 層 Lazy-SAT（CaDiCaL 195 + C++ MCQ）＋自己同型群軌道に対する節キャッシュ付インクリメンタル Lazy-SAT 頂点拡張 | — |
 
 ※ 上記に加え、`ternary-covering-code/` および `matmul-rank/` には各探索手法の実装と実験知見を収録しています。また、既存文献上界の Lean 4 形式化 PR（[#412](https://github.com/daniel-munro/leaps-in-bounds/pull/412) Snake/Coil、[#414](https://github.com/daniel-munro/leaps-in-bounds/pull/414) Kissing Number、[#418](https://github.com/daniel-munro/leaps-in-bounds/pull/418) Tammes、[#445](https://github.com/daniel-munro/leaps-in-bounds/pull/445) Rectilinear Crossing）も並行して提出しています。
 
@@ -32,6 +34,7 @@
 - [`zarankiewicz-upper/`](zarankiewicz-upper/README.md) — DGH LP / MILP / 非対称DP / `slackCost` 解析・`z(33; 2) <= 202` 発見記録（11ファイル）
 - [`rectilinear-crossing/`](rectilinear-crossing/README.md) — 1D Arrangement Ray Sweep・周期 SA・2-opt Ejection Chain・テレポート掃引・自動ズーム・Cross-$n$ カスケード・$C_3$ 対称探索（12ファイル＋記録）
 - [`matmul-rank/`](matmul-rank/README.md) — 行列積テンソルランク `⟨4,6,6⟩` / `⟨4,5,5⟩` に対する Z/F2/F3/SA Flip Graph・Hensel Lifting・行列フリー PCG-LM（R/C/平滑トリプル剪定）ソルバー群（24ファイル＋記録）
+- [`three-color-ramsey/`](three-color-ramsey/README.md) — CRT 純巡回 $\mathbb{Z}_t \times \mathrm{GF}(q)$ Paley 層 Lazy-SAT・自己同型群軌道インクリメンタル頂点拡張クライマー・L4 GPU ビットボード SA・独立 C++17 OpenMP 厳密検証器（12ファイル＋ウィットネス）
 
 ## 実行環境・ビルド方法
 
