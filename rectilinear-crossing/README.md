@@ -1,7 +1,7 @@
 # Rectilinear Crossing Number (`rectilinear-crossing`)
 
 完全グラフ $K_n$ の直線交点数 $\overline{\mathrm{cr}}(K_n)$（$n \le 100$）の上界探索ソルバー群と実験記録です。
-このソルバー群により **PR [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465)（17 件・総改善 -89 交点）** および **PR [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506)（35 件・総改善 -456 交点）** を達成・提出しました。
+このソルバー群により **PR [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465)（17 件・総改善 -89 交点）**、**PR [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506)（35 件・総改善 -456 交点）**、**PR [#888](https://github.com/daniel-munro/leaps-in-bounds/pull/888)（5 件・総改善 -25 交点）**、および **L4 GPU v2.0 深掘り探索（18 件・総改善 -104 交点）** を達成・提出しました。
 
 ## 収録ファイル
 
@@ -19,6 +19,9 @@
 | `harvest_upstream.py` | **上流最新証明書ハーベスタ** | `daniel-munro/leaps-in-bounds` `upstream/main` から最新の上界証明書を取得・厳密検算してベースラインを構築。 |
 | `export_v2_certs.py` | **証明書エクスポート＆独立検算** | 最良点集合を独立した Python $O(n^4)$ `rectilinear_crossings` / `no_three_collinear` で検算し、YAML 証明書を出力。 |
 | `run_official_checks_v2.py` | **公式チェッカー一括実行** | `check_notes`、`verify_certificates.py --dry-run`、`check_certificates.py --allow-pending --new` を一括実行。 |
+| `rcn_l4_v2.cu` | **NVIDIA L4 GPU CUDA C++ 1D 全直線スイープ v2.0** | 116〜232 レプリカ並列・CUB `BlockRadixSort`（`int64` 相対差分＋FP64 精密交差イベント計算）・128-bit 厳密幾何検証・フィラメント指向方向サンプリング・偶奇 $n$ 適応型 SA・2 ステップ Ejection バースト・12 コア OpenMP 中央値距離基準クロスフィラメント `RELOCATE`/`DROP`/`SPLIT` シード生成器を統合（153k〜912k sweeps/秒、スピル 0 バイト）。 |
+| `rcn_orchestrator.py` | **L4 GPU ウェーブ＋双方向カスケード実行ドライバ** | 中央値距離基準 `RELOCATE1/2/3`・3 回対称維持 `DROP1..3`/`SPLIT1..3`・外殻外射影変換＋85% タイル正規化シードによる多ウェーブ探索、$O(n^4)$ 独立検算・公式チェッカー検証・自動保存を実行。 |
+| `rcn_wave4_sniper.py` | **3 腕回転クローン＋ワイドビーム深掘りスナイパー** | 単一アームの $0^\circ/120^\circ/240^\circ$ 複製による 3 腕回転クローン、ワイドビーム `DROP1..3`/`SPLIT1..3`、120,000 ステップ長時間一気緩和を実行。 |
 
 ## ビルド・実行例
 
@@ -30,6 +33,10 @@ g++ -O3 -march=native -fopenmp rcn_hybrid.cpp -o rcn_hybrid
 g++ -O3 -march=native -std=c++20 rcn_teleport_sweep.cpp -o rcn_teleport_sweep
 g++ -O3 -march=native -std=c++20 rcn_xseed.cpp -o rcn_xseed
 ./rcn_teleport_sweep <input.txt> <output.txt> <seconds> <seed> <mode>
+# L4 GPU CUDA C++ v2.0 ソルバー（sm_89 / OpenMP）
+nvcc -O3 -arch=sm_89 -Xcompiler -fopenmp -Xcompiler -fPIC -shared rcn_l4_v2.cu -o /content/librcn_l4_v2.so
+python3 rcn_orchestrator.py 45000 2 97 98 99 100
+python3 rcn_wave4_sniper.py 95 89 85 87 81
 ```
 
 ## 更新した 17 件の上界（PR #465）
@@ -98,3 +105,29 @@ PR #465 / #476 / #495 反映後の `upstream/main`（`08b56cc`）から、さら
 | 98 | 1,347,493 | **1,347,462** | -31 |
 | 99 | 1,404,484 | **1,404,396** | **-88** |
 | 100 | 1,463,320 | **1,463,278** | -42 |
+
+## 更新した 18 件の上界（2026-12-27 L4 GPU v2.0 深掘り探索）
+
+PR #888 反映後の `upstream/main`（`4ed82d2`）から、さらに **18 件（合計 -104 交点）** を更新。
+すべて `scripts/verify_certificates.py --dry-run`（`18 of 18 certificates passed`）、`scripts/check_certificates.py --allow-pending --new`、および `sh scripts/build.sh check` で検証済み。
+
+| $n$ | 旧上界 | 新上界 | 改善幅 |
+| :---: | :---: | :---: | :---: |
+| 51 | 91,442 | **91,440** | -2 |
+| 56 | 134,905 | **134,904** | -1 |
+| 62 | 205,622 | **205,621** | -1 |
+| 63 | 219,645 | **219,639** | -6 |
+| 65 | 249,944 | **249,942** | -2 |
+| 69 | 319,673 | **319,669** | -4 |
+| 71 | 359,637 | **359,635** | -2 |
+| 74 | 426,372 | **426,368** | -4 |
+| 78 | 529,241 | **529,239** | -2 |
+| 79 | 557,729 | **557,723** | -6 |
+| 82 | 649,832 | **649,828** | -4 |
+| 83 | 682,950 | **682,948** | -2 |
+| 90 | 951,344 | **951,325** | **-19** |
+| 94 | 1,136,514 | **1,136,509** | -5 |
+| 97 | 1,292,178 | **1,292,164** | **-14** |
+| 98 | 1,347,431 | **1,347,411** | **-20** |
+| 99 | 1,404,342 | **1,404,340** | -2 |
+| 100 | 1,463,259 | **1,463,251** | **-8** |
