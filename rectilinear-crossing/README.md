@@ -1,7 +1,7 @@
 # Rectilinear Crossing Number (`rectilinear-crossing`)
 
 完全グラフ $K_n$ の直線交点数 $\overline{\mathrm{cr}}(K_n)$（$n \le 100$）の上界探索ソルバー群と実験記録です。
-このソルバー群により **PR [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465)（17 件・総改善 -89 交点）**、**PR [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506)（35 件・総改善 -456 交点）**、**PR [#888](https://github.com/daniel-munro/leaps-in-bounds/pull/888)（5 件・総改善 -25 交点）**、および **L4 GPU v2.0 深掘り探索（18 件・総改善 -104 交点）** を達成・提出しました。
+このソルバー群により **PR [#465](https://github.com/daniel-munro/leaps-in-bounds/pull/465)（17 件・総改善 -89 交点）**、**PR [#506](https://github.com/daniel-munro/leaps-in-bounds/pull/506)（35 件・総改善 -456 交点）**、**PR [#888](https://github.com/daniel-munro/leaps-in-bounds/pull/888)（5 件・総改善 -25 交点）**、および **PR [#905](https://github.com/daniel-munro/leaps-in-bounds/pull/905)（18 件・総改善 -104 交点）** を達成・提出しました。
 
 ## 収録ファイル
 
@@ -106,7 +106,7 @@ PR #465 / #476 / #495 反映後の `upstream/main`（`08b56cc`）から、さら
 | 99 | 1,404,484 | **1,404,396** | **-88** |
 | 100 | 1,463,320 | **1,463,278** | -42 |
 
-## 更新した 18 件の上界（2026-12-27 L4 GPU v2.0 深掘り探索）
+## 更新した 18 件の上界（PR #905 / 2026-12-27 L4 GPU v2.0 深掘り探索）
 
 PR #888 反映後の `upstream/main`（`4ed82d2`）から、さらに **18 件（合計 -104 交点）** を更新。
 すべて `scripts/verify_certificates.py --dry-run`（`18 of 18 certificates passed`）、`scripts/check_certificates.py --allow-pending --new`、および `sh scripts/build.sh check` で検証済み。
